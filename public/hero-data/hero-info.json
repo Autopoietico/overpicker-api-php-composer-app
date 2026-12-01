@@ -18,30 +18,30 @@
     ],
     "counters": [
       {
-        "name": "Wrecking Ball",
-        "score": 10
+        "name": "Baptiste",
+        "score": 20
       },
       {
-        "name": "Lúcio",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       },
       {
-        "name": "Vendetta",
-        "score": 10
+        "name": "Junkrat",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Sombra",
-        "score": 10
-      },
-      {
-        "name": "Winston",
-        "score": 10
-      },
-      {
         "name": "Lifeweaver",
-        "score": 10
+        "score": 20
+      },
+      {
+        "name": "Soldier: 76",
+        "score": 20
+      },
+      {
+        "name": "Moira",
+        "score": 20
       }
     ],
     "best_synergies": [
@@ -50,25 +50,25 @@
         "score": 20
       },
       {
-        "name": "Reinhardt",
-        "score": 20
+        "name": "Soldier: 76",
+        "score": 10
       },
       {
-        "name": "Genji",
-        "score": 20
+        "name": "Mei",
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Jetpack Cat",
+        "name": "Ashe",
+        "score": -20
+      },
+      {
+        "name": "Brigitte",
         "score": -20
       },
       {
         "name": "Sierra",
-        "score": -20
-      },
-      {
-        "name": "Juno",
         "score": -20
       }
     ],
@@ -101,57 +101,57 @@
     ],
     "counters": [
       {
-        "name": "D.Mon",
+        "name": "Wrecking Ball",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Emre",
         "score": 20
       },
       {
-        "name": "Sierra",
+        "name": "Mizuki",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Lifeweaver",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Doomfist",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Junkrat",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Juno",
+        "name": "Winston",
+        "score": 20
+      },
+      {
+        "name": "Reaper",
         "score": 20
       },
       {
         "name": "Widowmaker",
         "score": 20
-      },
-      {
-        "name": "Winston",
-        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Hanzo",
+        "name": "Mercy",
         "score": -20
       },
       {
-        "name": "Sojourn",
+        "name": "Sierra",
         "score": -20
       },
       {
-        "name": "Tracer",
+        "name": "Domina",
         "score": -20
       }
     ],
@@ -185,29 +185,29 @@
     ],
     "counters": [
       {
-        "name": "Wrecking Ball",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "Mauga",
+        "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "Tracer",
+        "name": "Baptiste",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Wrecking Ball",
+        "name": "Venture",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "D.Mon",
         "score": 20
       },
       {
-        "name": "Tracer",
+        "name": "Freja",
         "score": 20
       }
     ],
@@ -217,25 +217,25 @@
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Ramattra",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Junkrat",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Sojourn",
-        "score": -20
-      },
-      {
         "name": "Torbjörn",
         "score": -20
       },
       {
-        "name": "Sombra",
+        "name": "D.Mon",
+        "score": -20
+      },
+      {
+        "name": "Soldier: 76",
         "score": -20
       }
     ],
@@ -269,57 +269,57 @@
     ],
     "counters": [
       {
-        "name": "Junker Queen",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Winston",
         "score": 20
       },
       {
-        "name": "Anran",
+        "name": "Lifeweaver",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Junker Queen",
+        "name": "Ana",
         "score": 20
       },
       {
-        "name": "Anran",
+        "name": "Illari",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Ashe",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Reinhardt",
-        "score": 20
-      },
-      {
-        "name": "Sigma",
-        "score": 20
-      },
-      {
         "name": "Brigitte",
         "score": 20
+      },
+      {
+        "name": "Jetpack Cat",
+        "score": 20
+      },
+      {
+        "name": "Pharah",
+        "score": 10
       }
     ],
     "worst_synergies": [
-      {
-        "name": "Doctrine",
-        "score": -20
-      },
       {
         "name": "Juno",
         "score": -20
       },
       {
-        "name": "Mercy",
+        "name": "Zarya",
+        "score": -20
+      },
+      {
+        "name": "Junkrat",
         "score": -20
       }
     ],
@@ -350,57 +350,57 @@
     ],
     "counters": [
       {
-        "name": "Echo",
+        "name": "Zarya",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Widowmaker",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Pharah",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Echo",
+        "name": "Domina",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Wuyang",
         "score": 20
       },
       {
-        "name": "Reaper",
+        "name": "Mizuki",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Sigma",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Reinhardt",
-        "score": 10
+        "name": "Emre",
+        "score": 20
       },
       {
-        "name": "Emre",
-        "score": 10
+        "name": "Sigma",
+        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Genji",
+        "name": "Junker Queen",
         "score": -20
       },
       {
-        "name": "Sombra",
+        "name": "Zenyatta",
         "score": -20
       },
       {
-        "name": "Sierra",
+        "name": "Zarya",
         "score": -20
       }
     ],
@@ -432,57 +432,57 @@
     ],
     "counters": [
       {
-        "name": "Widowmaker",
+        "name": "Illari",
         "score": 20
       },
       {
-        "name": "Jetpack Cat",
-        "score": 20
+        "name": "Mercy",
+        "score": 10
       },
       {
-        "name": "Ramattra",
-        "score": 20
+        "name": "Sojourn",
+        "score": 10
       }
     ],
     "countered_by": [
       {
-        "name": "Widowmaker",
+        "name": "Doomfist",
         "score": 20
       },
       {
-        "name": "Jetpack Cat",
+        "name": "Kiriko",
         "score": 20
       },
       {
-        "name": "Ramattra",
+        "name": "Tracer",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Winston",
+        "name": "Baptiste",
         "score": 20
+      },
+      {
+        "name": "D.Va",
+        "score": 10
       },
       {
         "name": "Wrecking Ball",
-        "score": 20
-      },
-      {
-        "name": "Baptiste",
-        "score": 20
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Mercy",
+        "name": "Ana",
         "score": -20
       },
       {
-        "name": "D.Mon",
+        "name": "Sigma",
         "score": -20
       },
       {
-        "name": "Wuyang",
+        "name": "Soldier: 76",
         "score": -20
       }
     ],
@@ -516,57 +516,57 @@
     ],
     "counters": [
       {
-        "name": "Winston",
-        "score": 10
+        "name": "Baptiste",
+        "score": 20
       },
       {
-        "name": "Sigma",
-        "score": 10
+        "name": "Junkrat",
+        "score": 20
       },
       {
-        "name": "Vendetta",
-        "score": 10
+        "name": "Reaper",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Reinhardt",
-        "score": 10
+        "name": "Pharah",
+        "score": 20
       },
       {
-        "name": "Emre",
-        "score": 10
+        "name": "Lifeweaver",
+        "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Lifeweaver",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Hazard",
+        "name": "Venture",
         "score": 10
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Reaper",
         "score": 10
       }
     ],
     "worst_synergies": [
       {
+        "name": "Roadhog",
+        "score": -20
+      },
+      {
         "name": "Sojourn",
         "score": -20
       },
       {
-        "name": "Tracer",
-        "score": -20
-      },
-      {
-        "name": "Juno",
+        "name": "Illari",
         "score": -20
       }
     ],
@@ -599,29 +599,29 @@
     ],
     "counters": [
       {
-        "name": "Widowmaker",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Sigma",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Widowmaker",
+        "name": "Zarya",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Mei",
         "score": 20
       },
       {
-        "name": "Pharah",
+        "name": "Baptiste",
         "score": 20
       }
     ],
@@ -631,25 +631,25 @@
         "score": 20
       },
       {
-        "name": "Echo",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "Sojourn",
+        "name": "Wuyang",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Hazard",
+        "name": "Kiriko",
         "score": -20
       },
       {
-        "name": "Sigma",
+        "name": "Sierra",
         "score": -20
       },
       {
-        "name": "D.Mon",
+        "name": "Doctrine",
         "score": -20
       }
     ],
@@ -684,58 +684,58 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Hanzo",
         "score": 20
       },
       {
-        "name": "Anran",
+        "name": "Ashe",
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Sojourn",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Reinhardt",
-        "score": 20
+        "name": "Echo",
+        "score": 10
       },
       {
-        "name": "Illari",
-        "score": 20
+        "name": "Mei",
+        "score": 10
       },
       {
-        "name": "Anran",
-        "score": 20
+        "name": "Doomfist",
+        "score": 10
       }
     ],
     "best_synergies": [
-      {
-        "name": "Doctrine",
-        "score": 20
-      },
       {
         "name": "Echo",
         "score": 20
       },
       {
-        "name": "Mei",
-        "score": 20
+        "name": "Hanzo",
+        "score": 10
+      },
+      {
+        "name": "Doctrine",
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "D.Va",
+        "name": "Ashe",
         "score": -20
       },
       {
-        "name": "Domina",
+        "name": "Torbjörn",
         "score": -20
       },
       {
-        "name": "Wrecking Ball",
-        "score": -20
+        "name": "Sigma",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -775,58 +775,58 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Lifeweaver",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Reaper",
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Genji",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Lúcio",
+        "name": "Juno",
         "score": 20
       },
       {
-        "name": "Venture",
-        "score": 20
+        "name": "Soldier: 76",
+        "score": 10
       },
       {
-        "name": "Mauga",
-        "score": 20
+        "name": "Reinhardt",
+        "score": 10
       }
     ],
     "best_synergies": [
       {
-        "name": "Shion",
-        "score": 20
-      },
-      {
-        "name": "D.Mon",
+        "name": "Juno",
         "score": 20
       },
       {
         "name": "Hanzo",
         "score": 20
+      },
+      {
+        "name": "Mercy",
+        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Baptiste",
+        "name": "Freja",
         "score": -20
       },
       {
-        "name": "Reaper",
-        "score": -20
+        "name": "D.Va",
+        "score": -10
       },
       {
-        "name": "Illari",
-        "score": -20
+        "name": "Kiriko",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -858,35 +858,35 @@
     ],
     "counters": [
       {
-        "name": "Doctrine",
+        "name": "Bastion",
+        "score": 20
+      },
+      {
+        "name": "Pharah",
         "score": 20
       },
       {
         "name": "Sombra",
-        "score": 20
-      },
-      {
-        "name": "Genji",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Doctrine",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Anran",
+        "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "Illari",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Soldier: 76",
+        "name": "Reinhardt",
         "score": 10
       },
       {
@@ -894,21 +894,21 @@
         "score": 10
       },
       {
-        "name": "Venture",
+        "name": "Mei",
         "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Doomfist",
+        "name": "Echo",
         "score": -20
       },
       {
-        "name": "Winston",
+        "name": "Brigitte",
         "score": -20
       },
       {
-        "name": "D.Mon",
+        "name": "Emre",
         "score": -20
       }
     ],
@@ -942,58 +942,58 @@
     ],
     "counters": [
       {
-        "name": "Winston",
-        "score": 20
-      },
-      {
-        "name": "Hanzo",
-        "score": 20
-      },
-      {
         "name": "Sojourn",
+        "score": 20
+      },
+      {
+        "name": "Brigitte",
+        "score": 20
+      },
+      {
+        "name": "Reinhardt",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Hanzo",
+        "name": "Junker Queen",
         "score": 20
       },
       {
-        "name": "Winston",
-        "score": 20
+        "name": "Shion",
+        "score": 10
       },
       {
-        "name": "Moira",
-        "score": 20
+        "name": "Freja",
+        "score": 10
       }
     ],
     "best_synergies": [
       {
+        "name": "Vendetta",
+        "score": 20
+      },
+      {
+        "name": "Sombra",
+        "score": 20
+      },
+      {
         "name": "Juno",
-        "score": 20
-      },
-      {
-        "name": "Freja",
-        "score": 20
-      },
-      {
-        "name": "Moira",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Domina",
+        "name": "Lifeweaver",
         "score": -20
       },
       {
-        "name": "Mauga",
-        "score": -20
+        "name": "Sigma",
+        "score": -10
       },
       {
-        "name": "Hazard",
-        "score": -20
+        "name": "Winston",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -1024,57 +1024,57 @@
     ],
     "counters": [
       {
-        "name": "Shion",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Wuyang",
+        "name": "Sombra",
         "score": 20
       },
       {
-        "name": "Echo",
+        "name": "Sigma",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Wuyang",
+        "name": "Genji",
         "score": 20
       },
       {
-        "name": "Widowmaker",
+        "name": "Domina",
         "score": 20
       }
     ],
     "best_synergies": [
       {
+        "name": "Illari",
+        "score": 20
+      },
+      {
+        "name": "Soldier: 76",
+        "score": 20
+      },
+      {
         "name": "D.Mon",
-        "score": 20
-      },
-      {
-        "name": "Lifeweaver",
-        "score": 20
-      },
-      {
-        "name": "D.Va",
-        "score": 20
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Shion",
+        "name": "Domina",
         "score": -20
       },
       {
-        "name": "Widowmaker",
+        "name": "Genji",
         "score": -20
       },
       {
-        "name": "Bastion",
+        "name": "Kiriko",
         "score": -20
       }
     ],
@@ -1107,30 +1107,30 @@
     ],
     "counters": [
       {
-        "name": "Shion",
+        "name": "Brigitte",
         "score": 20
       },
       {
-        "name": "Mauga",
-        "score": 10
+        "name": "Lifeweaver",
+        "score": 20
       },
       {
-        "name": "Bastion",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Pharah",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "Mauga",
-        "score": 10
+        "name": "Anran",
+        "score": 20
       }
     ],
     "best_synergies": [
@@ -1143,21 +1143,21 @@
         "score": 20
       },
       {
-        "name": "Kiriko",
+        "name": "Mercy",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Symmetra",
+        "name": "Junker Queen",
         "score": -20
       },
       {
-        "name": "Shion",
+        "name": "Ramattra",
         "score": -20
       },
       {
-        "name": "Moira",
+        "name": "Lúcio",
         "score": -20
       }
     ],
@@ -1188,58 +1188,58 @@
     ],
     "counters": [
       {
-        "name": "Freja",
+        "name": "Kiriko",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Zenyatta",
         "score": 20
       },
       {
-        "name": "Pharah",
+        "name": "Bastion",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Pharah",
+        "name": "Junker Queen",
         "score": 20
       },
       {
-        "name": "D.Mon",
-        "score": 20
+        "name": "Winston",
+        "score": 10
       },
       {
-        "name": "Mei",
-        "score": 20
+        "name": "Doctrine",
+        "score": 10
       }
     ],
     "best_synergies": [
       {
-        "name": "Doomfist",
+        "name": "Zenyatta",
         "score": 20
       },
       {
-        "name": "Moira",
+        "name": "Kiriko",
         "score": 20
       },
       {
-        "name": "Juno",
+        "name": "Reinhardt",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Shion",
+        "name": "Sombra",
         "score": -20
       },
       {
-        "name": "Hanzo",
+        "name": "Doctrine",
         "score": -20
       },
       {
-        "name": "Symmetra",
-        "score": -20
+        "name": "Brigitte",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -1270,57 +1270,57 @@
     ],
     "counters": [
       {
-        "name": "Zarya",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Widowmaker",
+        "name": "Echo",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Venture",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Domina",
+        "name": "Doctrine",
         "score": 20
       },
       {
-        "name": "Widowmaker",
+        "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "D.Mon",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Sombra",
+        "name": "Sojourn",
         "score": 20
       },
       {
-        "name": "Wuyang",
-        "score": 10
+        "name": "Hanzo",
+        "score": 20
       },
       {
-        "name": "Ana",
-        "score": 10
+        "name": "Roadhog",
+        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Bastion",
+        "name": "Winston",
         "score": -20
       },
       {
-        "name": "Venture",
+        "name": "Echo",
         "score": -20
       },
       {
-        "name": "Pharah",
+        "name": "Mizuki",
         "score": -20
       }
     ],
@@ -1351,33 +1351,37 @@
     ],
     "counters": [
       {
-        "name": "Doomfist",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Torbjörn",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Doomfist",
+        "name": "Shion",
         "score": 20
       },
       {
-        "name": "Mei",
+        "name": "D.Mon",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Reinhardt",
         "score": 20
       }
     ],
     "best_synergies": [
+      {
+        "name": "Genji",
+        "score": 20
+      },
       {
         "name": "Doctrine",
         "score": 20
@@ -1385,23 +1389,19 @@
       {
         "name": "Ramattra",
         "score": 20
-      },
-      {
-        "name": "Kiriko",
-        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Pharah",
+        "name": "Sigma",
         "score": -20
       },
       {
-        "name": "Anran",
+        "name": "Soldier: 76",
         "score": -20
       },
       {
-        "name": "Freja",
+        "name": "Bastion",
         "score": -20
       }
     ],
@@ -1439,58 +1439,58 @@
     ],
     "counters": [
       {
-        "name": "Symmetra",
-        "score": 10
-      },
-      {
-        "name": "Ramattra",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       },
       {
         "name": "Bastion",
+        "score": 20
+      },
+      {
+        "name": "Moira",
         "score": 10
       }
     ],
     "countered_by": [
       {
-        "name": "Ramattra",
+        "name": "Mauga",
         "score": 20
       },
       {
-        "name": "Pharah",
+        "name": "Vendetta",
         "score": 10
       },
       {
-        "name": "Mizuki",
+        "name": "Torbjörn",
         "score": 10
       }
     ],
     "best_synergies": [
       {
-        "name": "Sombra",
+        "name": "Lifeweaver",
         "score": 20
       },
       {
-        "name": "Soldier: 76",
+        "name": "Jetpack Cat",
         "score": 20
       },
       {
-        "name": "Cassidy",
+        "name": "Genji",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Roadhog",
+        "name": "Junkrat",
         "score": -20
       },
       {
-        "name": "Winston",
-        "score": -20
+        "name": "Reinhardt",
+        "score": -10
       },
       {
-        "name": "Wrecking Ball",
-        "score": -20
+        "name": "Mauga",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -1522,57 +1522,57 @@
     ],
     "counters": [
       {
-        "name": "D.Mon",
+        "name": "Domina",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Baptiste",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Moira",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Jetpack Cat",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Wuyang",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Brigitte",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Ashe",
+        "name": "Echo",
         "score": 20
       },
       {
-        "name": "Tracer",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Jetpack Cat",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Shion",
-        "score": -20
-      },
-      {
-        "name": "Doctrine",
+        "name": "Sierra",
         "score": -20
       },
       {
         "name": "Brigitte",
+        "score": -20
+      },
+      {
+        "name": "Orisa",
         "score": -20
       }
     ],
@@ -1606,57 +1606,57 @@
     ],
     "counters": [
       {
-        "name": "Brigitte",
+        "name": "Illari",
         "score": 20
       },
       {
-        "name": "Sojourn",
+        "name": "Vendetta",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Anran",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Brigitte",
+        "name": "Sombra",
         "score": 20
       },
       {
-        "name": "Sojourn",
+        "name": "Genji",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Junkrat",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Venture",
+        "name": "Baptiste",
         "score": 20
       },
       {
-        "name": "Torbjörn",
-        "score": 10
+        "name": "Hazard",
+        "score": 20
       },
       {
-        "name": "Freja",
+        "name": "Ashe",
         "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Ana",
+        "name": "Roadhog",
         "score": -20
       },
       {
-        "name": "Moira",
+        "name": "Shion",
         "score": -20
       },
       {
-        "name": "Juno",
+        "name": "Mizuki",
         "score": -20
       }
     ],
@@ -1691,30 +1691,30 @@
     ],
     "counters": [
       {
-        "name": "Baptiste",
+        "name": "Doomfist",
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "Sierra",
         "score": 20
       },
       {
-        "name": "Sigma",
+        "name": "Wuyang",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Baptiste",
+        "name": "Mei",
         "score": 20
       },
       {
         "name": "Shion",
-        "score": 20
+        "score": 10
       },
       {
-        "name": "Sigma",
-        "score": 20
+        "name": "Ashe",
+        "score": 10
       }
     ],
     "best_synergies": [
@@ -1723,7 +1723,7 @@
         "score": 20
       },
       {
-        "name": "Moira",
+        "name": "Zenyatta",
         "score": 20
       },
       {
@@ -1733,16 +1733,16 @@
     ],
     "worst_synergies": [
       {
-        "name": "Mauga",
+        "name": "Emre",
         "score": -20
       },
       {
-        "name": "Hazard",
+        "name": "Brigitte",
         "score": -20
       },
       {
-        "name": "Reinhardt",
-        "score": -20
+        "name": "Domina",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -1772,57 +1772,57 @@
     ],
     "counters": [
       {
-        "name": "Sombra",
+        "name": "Wuyang",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Brigitte",
         "score": 20
       },
       {
-        "name": "Freja",
+        "name": "Emre",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Sombra",
+        "name": "Ashe",
         "score": 20
       },
       {
-        "name": "Tracer",
+        "name": "Mauga",
         "score": 20
       },
       {
-        "name": "Freja",
+        "name": "Mercy",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Orisa",
+        "name": "Shion",
         "score": 20
       },
       {
-        "name": "Lifeweaver",
+        "name": "Sojourn",
         "score": 20
       },
       {
-        "name": "Doomfist",
+        "name": "Illari",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
+        "name": "Sierra",
+        "score": -20
+      },
+      {
         "name": "Reaper",
         "score": -20
       },
       {
-        "name": "Venture",
-        "score": -20
-      },
-      {
-        "name": "Widowmaker",
+        "name": "Baptiste",
         "score": -20
       }
     ],
@@ -1855,11 +1855,11 @@
     ],
     "counters": [
       {
-        "name": "Bastion",
+        "name": "Shion",
         "score": 20
       },
       {
-        "name": "Jetpack Cat",
+        "name": "Lifeweaver",
         "score": 20
       },
       {
@@ -1869,29 +1869,29 @@
     ],
     "countered_by": [
       {
-        "name": "Jetpack Cat",
-        "score": 10
-      },
-      {
         "name": "Pharah",
-        "score": 10
+        "score": 20
       },
       {
-        "name": "Hazard",
+        "name": "Symmetra",
+        "score": 20
+      },
+      {
+        "name": "Lúcio",
         "score": 10
       }
     ],
     "best_synergies": [
       {
-        "name": "Doomfist",
+        "name": "Doctrine",
         "score": 20
       },
       {
-        "name": "Anran",
+        "name": "Mercy",
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "Junkrat",
         "score": 20
       }
     ],
@@ -1901,11 +1901,11 @@
         "score": -20
       },
       {
-        "name": "Jetpack Cat",
+        "name": "Vendetta",
         "score": -10
       },
       {
-        "name": "Zenyatta",
+        "name": "Tracer",
         "score": -10
       }
     ],
@@ -1939,49 +1939,49 @@
     ],
     "counters": [
       {
-        "name": "Jetpack Cat",
-        "score": 10
+        "name": "Brigitte",
+        "score": 20
       },
       {
-        "name": "Freja",
-        "score": 10
+        "name": "Soldier: 76",
+        "score": 20
       },
       {
-        "name": "Genji",
-        "score": 10
+        "name": "Winston",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Freja",
+        "name": "Sombra",
+        "score": 20
+      },
+      {
+        "name": "Lúcio",
         "score": 20
       },
       {
         "name": "Shion",
         "score": 20
-      },
-      {
-        "name": "Moira",
-        "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Pharah",
+        "name": "Zenyatta",
         "score": 20
       },
       {
-        "name": "Sigma",
+        "name": "Mizuki",
         "score": 10
       },
       {
-        "name": "Emre",
-        "score": 0
+        "name": "Freja",
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Moira",
+        "name": "Lifeweaver",
         "score": -20
       },
       {
@@ -1989,7 +1989,7 @@
         "score": -20
       },
       {
-        "name": "Ana",
+        "name": "Wuyang",
         "score": -20
       }
     ],
@@ -2023,57 +2023,57 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Anran",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Ana",
         "score": 20
       },
       {
-        "name": "Ramattra",
+        "name": "Lúcio",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Venture",
+        "name": "Doctrine",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Sojourn",
         "score": 20
       },
       {
-        "name": "Ramattra",
+        "name": "Juno",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Echo",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Cassidy",
+        "name": "Hazard",
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "Lúcio",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Mizuki",
-        "score": -20
-      },
-      {
-        "name": "Zenyatta",
+        "name": "Kiriko",
         "score": -20
       },
       {
         "name": "Mercy",
+        "score": -20
+      },
+      {
+        "name": "Doomfist",
         "score": -20
       }
     ],
@@ -2107,58 +2107,58 @@
     ],
     "counters": [
       {
-        "name": "Doctrine",
+        "name": "Pharah",
         "score": 20
       },
       {
-        "name": "Widowmaker",
+        "name": "Kiriko",
         "score": 20
       },
       {
-        "name": "Sigma",
+        "name": "Roadhog",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Doctrine",
+        "name": "Lifeweaver",
         "score": 20
       },
       {
-        "name": "Sigma",
+        "name": "Genji",
         "score": 20
       },
       {
-        "name": "Widowmaker",
-        "score": 20
+        "name": "Reinhardt",
+        "score": 10
       }
     ],
     "best_synergies": [
+      {
+        "name": "Reaper",
+        "score": 20
+      },
       {
         "name": "Vendetta",
         "score": 20
       },
       {
-        "name": "Torbjörn",
-        "score": 20
-      },
-      {
-        "name": "Wrecking Ball",
+        "name": "Winston",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Doctrine",
+        "name": "Emre",
         "score": -20
       },
       {
-        "name": "Sigma",
-        "score": -20
+        "name": "Ramattra",
+        "score": -10
       },
       {
-        "name": "Ana",
-        "score": -20
+        "name": "Junker Queen",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -2193,57 +2193,57 @@
     ],
     "counters": [
       {
-        "name": "Shion",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Sojourn",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Sombra",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Pharah",
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Juno",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Illari",
+        "name": "Reaper",
+        "score": 20
+      },
+      {
+        "name": "Reinhardt",
         "score": 10
       },
       {
         "name": "Anran",
         "score": 10
-      },
-      {
-        "name": "Lifeweaver",
-        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Doomfist",
+        "name": "Sombra",
         "score": -20
       },
       {
-        "name": "Junker Queen",
+        "name": "Sojourn",
         "score": -20
       },
       {
-        "name": "Roadhog",
+        "name": "Cassidy",
         "score": -20
       }
     ],
@@ -2278,57 +2278,57 @@
     ],
     "counters": [
       {
-        "name": "Freja",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "Junker Queen",
         "score": 20
       },
       {
-        "name": "Hanzo",
+        "name": "Baptiste",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Wuyang",
         "score": 20
       },
       {
-        "name": "Freja",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Hanzo",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       }
     ],
     "best_synergies": [
+      {
+        "name": "Torbjörn",
+        "score": 20
+      },
       {
         "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "D.Mon",
-        "score": 20
-      },
-      {
-        "name": "Moira",
+        "name": "Kiriko",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
+        "name": "Zenyatta",
+        "score": -20
+      },
+      {
         "name": "Tracer",
         "score": -20
       },
       {
-        "name": "Widowmaker",
-        "score": -20
-      },
-      {
-        "name": "Venture",
+        "name": "Brigitte",
         "score": -20
       }
     ],
@@ -2362,53 +2362,53 @@
     ],
     "counters": [
       {
-        "name": "Doctrine",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "Torbjörn",
-        "score": 10
+        "name": "Junkrat",
+        "score": 20
       },
       {
-        "name": "Widowmaker",
-        "score": 10
+        "name": "Baptiste",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Torbjörn",
+        "name": "Reaper",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "D.Mon",
         "score": 10
       },
       {
-        "name": "Reinhardt",
+        "name": "Lifeweaver",
         "score": 10
       }
     ],
     "best_synergies": [
       {
-        "name": "Sojourn",
-        "score": 20
-      },
-      {
-        "name": "Sierra",
-        "score": 20
-      },
-      {
         "name": "Roadhog",
+        "score": 20
+      },
+      {
+        "name": "Emre",
+        "score": 20
+      },
+      {
+        "name": "Juno",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Baptiste",
+        "name": "Lifeweaver",
         "score": -20
       },
       {
-        "name": "Brigitte",
+        "name": "Anran",
         "score": -20
       },
       {
@@ -2447,30 +2447,30 @@
     ],
     "counters": [
       {
-        "name": "D.Mon",
+        "name": "Domina",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Bastion",
         "score": 20
       },
       {
-        "name": "Lifeweaver",
+        "name": "Genji",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Ashe",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "Sombra",
-        "score": 10
+        "name": "Junkrat",
+        "score": 20
       }
     ],
     "best_synergies": [
@@ -2479,26 +2479,26 @@
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Kiriko",
         "score": 20
       },
       {
-        "name": "Reinhardt",
-        "score": 10
+        "name": "Sierra",
+        "score": 20
       }
     ],
     "worst_synergies": [
+      {
+        "name": "Genji",
+        "score": -20
+      },
       {
         "name": "Lifeweaver",
         "score": -20
       },
       {
-        "name": "Zenyatta",
+        "name": "Roadhog",
         "score": -20
-      },
-      {
-        "name": "Mercy",
-        "score": -10
       }
     ],
     "best_maps": [
@@ -2528,58 +2528,58 @@
     ],
     "counters": [
       {
-        "name": "Kiriko",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Doomfist",
+        "name": "Mauga",
         "score": 20
       },
       {
-        "name": "Anran",
-        "score": 10
+        "name": "Ramattra",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Echo",
         "score": 20
-      },
-      {
-        "name": "Mei",
-        "score": 10
       },
       {
         "name": "Baptiste",
-        "score": 10
+        "score": 20
+      },
+      {
+        "name": "Illari",
+        "score": 20
       }
     ],
     "best_synergies": [
-      {
-        "name": "Tracer",
-        "score": 20
-      },
       {
         "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Lifeweaver",
+        "score": 20
+      },
+      {
+        "name": "Tracer",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Emre",
+        "name": "Pharah",
         "score": -20
       },
       {
-        "name": "Kiriko",
+        "name": "Hazard",
         "score": -20
       },
       {
-        "name": "Jetpack Cat",
-        "score": -10
+        "name": "Bastion",
+        "score": -20
       }
     ],
     "best_maps": [
@@ -2609,57 +2609,57 @@
     ],
     "counters": [
       {
-        "name": "Vendetta",
+        "name": "Cassidy",
         "score": 20
       },
       {
-        "name": "Torbjörn",
+        "name": "Wrecking Ball",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Wuyang",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Vendetta",
+        "name": "Hazard",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Zarya",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "D.Va",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Tracer",
+        "name": "Sombra",
         "score": 20
+      },
+      {
+        "name": "Junker Queen",
+        "score": 10
       },
       {
         "name": "Pharah",
-        "score": 20
-      },
-      {
-        "name": "Junkrat",
-        "score": 20
+        "score": 10
       }
     ],
     "worst_synergies": [
+      {
+        "name": "Sojourn",
+        "score": -20
+      },
       {
         "name": "Zarya",
         "score": -20
       },
       {
-        "name": "Winston",
-        "score": -20
-      },
-      {
-        "name": "Reinhardt",
+        "name": "Reaper",
         "score": -20
       }
     ],
@@ -2690,57 +2690,57 @@
     ],
     "counters": [
       {
-        "name": "Freja",
+        "name": "Emre",
         "score": 20
       },
       {
-        "name": "Reaper",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "D.Va",
+        "name": "Mauga",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Freja",
+        "name": "Lúcio",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Sombra",
         "score": 20
       },
       {
-        "name": "Reaper",
+        "name": "Domina",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Kiriko",
+        "name": "Baptiste",
+        "score": 20
+      },
+      {
+        "name": "Juno",
         "score": 20
       },
       {
         "name": "Orisa",
         "score": 20
-      },
-      {
-        "name": "Ramattra",
-        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Hanzo",
+        "name": "Sierra",
         "score": -20
       },
       {
-        "name": "Genji",
+        "name": "Wrecking Ball",
         "score": -20
       },
       {
-        "name": "Sombra",
+        "name": "Moira",
         "score": -20
       }
     ],
@@ -2773,35 +2773,35 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Lifeweaver",
+        "name": "Soldier: 76",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Bastion",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Brigitte",
+        "name": "Sierra",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Lifeweaver",
+        "name": "Wuyang",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Pharah",
+        "name": "Ashe",
         "score": 20
       },
       {
@@ -2809,22 +2809,22 @@
         "score": 20
       },
       {
-        "name": "Sierra",
+        "name": "Jetpack Cat",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Wrecking Ball",
+        "name": "Emre",
         "score": -20
       },
       {
-        "name": "Hazard",
+        "name": "Vendetta",
         "score": -20
       },
       {
-        "name": "Doomfist",
-        "score": -10
+        "name": "Lúcio",
+        "score": -20
       }
     ],
     "best_maps": [
@@ -2855,49 +2855,49 @@
     ],
     "counters": [
       {
-        "name": "Pharah",
+        "name": "Mercy",
         "score": 20
       },
       {
-        "name": "Bastion",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Roadhog",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Pharah",
+        "name": "Sombra",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Doctrine",
         "score": 20
       },
       {
-        "name": "Bastion",
+        "name": "Sigma",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Wrecking Ball",
+        "name": "Lúcio",
         "score": 20
       },
       {
-        "name": "Zenyatta",
-        "score": 10
+        "name": "Anran",
+        "score": 20
       },
       {
-        "name": "Brigitte",
-        "score": 10
+        "name": "Mauga",
+        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Torbjörn",
+        "name": "Orisa",
         "score": -20
       },
       {
@@ -2905,7 +2905,7 @@
         "score": -20
       },
       {
-        "name": "Doctrine",
+        "name": "Emre",
         "score": -20
       }
     ],
@@ -2940,57 +2940,57 @@
     ],
     "counters": [
       {
-        "name": "D.Mon",
+        "name": "Echo",
         "score": 20
       },
       {
-        "name": "Wuyang",
+        "name": "Mei",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Winston",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Doomfist",
         "score": 20
       },
       {
-        "name": "Wuyang",
+        "name": "Moira",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Wrecking Ball",
         "score": 20
       }
     ],
     "best_synergies": [
       {
+        "name": "Bastion",
+        "score": 20
+      },
+      {
         "name": "Sierra",
         "score": 20
       },
       {
-        "name": "Ana",
-        "score": 20
-      },
-      {
-        "name": "Bastion",
+        "name": "Doomfist",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Junker Queen",
+        "name": "Sombra",
         "score": -20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Jetpack Cat",
         "score": -20
       },
       {
-        "name": "Hazard",
+        "name": "Doctrine",
         "score": -20
       }
     ],
@@ -3023,29 +3023,29 @@
     ],
     "counters": [
       {
-        "name": "Sombra",
+        "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Zarya",
+        "name": "Domina",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Baptiste",
+        "name": "Mercy",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "Hanzo",
         "score": 20
       },
       {
-        "name": "Zarya",
+        "name": "Pharah",
         "score": 20
       }
     ],
@@ -3055,25 +3055,25 @@
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Sierra",
+        "name": "Shion",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Hazard",
+        "name": "Sombra",
         "score": -20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Tracer",
         "score": -20
       },
       {
-        "name": "Winston",
+        "name": "Jetpack Cat",
         "score": -20
       }
     ],
@@ -3109,11 +3109,11 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Winston",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Ramattra",
         "score": 20
       },
       {
@@ -3123,16 +3123,16 @@
     ],
     "countered_by": [
       {
-        "name": "Anran",
+        "name": "Junker Queen",
         "score": 20
       },
       {
-        "name": "Brigitte",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Venture",
-        "score": 20
+        "name": "Wuyang",
+        "score": 10
       }
     ],
     "best_synergies": [
@@ -3141,26 +3141,26 @@
         "score": 20
       },
       {
-        "name": "Mercy",
+        "name": "Mizuki",
         "score": 20
       },
       {
-        "name": "Ramattra",
+        "name": "Junker Queen",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Bastion",
+        "name": "Junkrat",
         "score": -20
       },
       {
-        "name": "Symmetra",
-        "score": -10
+        "name": "Illari",
+        "score": -20
       },
       {
-        "name": "Anran",
-        "score": -10
+        "name": "D.Va",
+        "score": -20
       }
     ],
     "best_maps": [
@@ -3194,29 +3194,29 @@
     ],
     "counters": [
       {
-        "name": "Wrecking Ball",
+        "name": "Reaper",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Baptiste",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Widowmaker",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Wrecking Ball",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Sombra",
         "score": 20
       }
     ],
@@ -3226,25 +3226,25 @@
         "score": 20
       },
       {
-        "name": "Bastion",
+        "name": "Baptiste",
         "score": 20
       },
       {
-        "name": "Kiriko",
+        "name": "Tracer",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Wrecking Ball",
+        "name": "Sombra",
         "score": -20
       },
       {
-        "name": "Zarya",
+        "name": "Brigitte",
         "score": -20
       },
       {
-        "name": "Doomfist",
+        "name": "Hanzo",
         "score": -20
       }
     ],
@@ -3275,57 +3275,57 @@
     ],
     "counters": [
       {
-        "name": "Vendetta",
+        "name": "Pharah",
         "score": 20
       },
       {
-        "name": "Echo",
+        "name": "Winston",
         "score": 20
       },
       {
-        "name": "Mauga",
+        "name": "Kiriko",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Echo",
+        "name": "Juno",
         "score": 20
       },
       {
-        "name": "Mauga",
+        "name": "Sombra",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Soldier: 76",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Doctrine",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "Juno",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Lifeweaver",
+        "name": "Junkrat",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Echo",
-        "score": -20
-      },
-      {
-        "name": "Freja",
-        "score": -20
-      },
-      {
         "name": "Soldier: 76",
+        "score": -20
+      },
+      {
+        "name": "Wrecking Ball",
+        "score": -20
+      },
+      {
+        "name": "Brigitte",
         "score": -20
       }
     ],
@@ -3360,7 +3360,7 @@
     ],
     "counters": [
       {
-        "name": "Jetpack Cat",
+        "name": "Winston",
         "score": 20
       },
       {
@@ -3368,49 +3368,49 @@
         "score": 20
       },
       {
-        "name": "Bastion",
-        "score": 10
+        "name": "Domina",
+        "score": 20
       }
     ],
     "countered_by": [
-      {
-        "name": "Jetpack Cat",
-        "score": 20
-      },
       {
         "name": "Doomfist",
         "score": 20
       },
       {
-        "name": "Junker Queen",
-        "score": 10
+        "name": "Mauga",
+        "score": 20
+      },
+      {
+        "name": "Wrecking Ball",
+        "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Mercy",
+        "name": "Genji",
         "score": 20
       },
       {
-        "name": "Winston",
+        "name": "Roadhog",
         "score": 20
       },
       {
-        "name": "D.Va",
+        "name": "Junkrat",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
+        "name": "Orisa",
+        "score": -20
+      },
+      {
+        "name": "Emre",
+        "score": -20
+      },
+      {
         "name": "Cassidy",
-        "score": -20
-      },
-      {
-        "name": "Ashe",
-        "score": -20
-      },
-      {
-        "name": "Tracer",
         "score": -20
       }
     ],
@@ -3444,58 +3444,58 @@
     ],
     "counters": [
       {
-        "name": "Illari",
-        "score": 10
+        "name": "Reinhardt",
+        "score": 20
       },
       {
-        "name": "Brigitte",
-        "score": 10
+        "name": "Orisa",
+        "score": 20
       },
       {
-        "name": "Roadhog",
-        "score": 10
+        "name": "Sigma",
+        "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Roadhog",
-        "score": 10
+        "name": "Ramattra",
+        "score": 20
       },
       {
-        "name": "Lifeweaver",
-        "score": 10
+        "name": "Tracer",
+        "score": 20
       },
       {
-        "name": "Baptiste",
-        "score": 0
+        "name": "Kiriko",
+        "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Hazard",
+        "name": "Echo",
         "score": 20
       },
       {
-        "name": "Juno",
+        "name": "Ana",
         "score": 20
       },
       {
-        "name": "Junker Queen",
+        "name": "Emre",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
+        "name": "Wrecking Ball",
+        "score": -20
+      },
+      {
         "name": "Shion",
         "score": -20
       },
       {
-        "name": "Vendetta",
+        "name": "Hanzo",
         "score": -20
-      },
-      {
-        "name": "Wrecking Ball",
-        "score": -10
       }
     ],
     "best_maps": [
@@ -3528,57 +3528,57 @@
     ],
     "counters": [
       {
-        "name": "Vendetta",
+        "name": "Reaper",
         "score": 20
       },
       {
-        "name": "Junkrat",
+        "name": "Shion",
         "score": 20
       },
       {
-        "name": "Zarya",
+        "name": "Pharah",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Junkrat",
+        "name": "Domina",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Echo",
         "score": 20
       },
       {
-        "name": "Baptiste",
+        "name": "Mauga",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Genji",
-        "score": 20
-      },
-      {
         "name": "Ana",
         "score": 20
       },
       {
-        "name": "Hazard",
+        "name": "Orisa",
+        "score": 20
+      },
+      {
+        "name": "Doomfist",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Bastion",
+        "name": "Sigma",
         "score": -20
       },
       {
-        "name": "Pharah",
+        "name": "Freja",
         "score": -20
       },
       {
-        "name": "Symmetra",
+        "name": "Roadhog",
         "score": -20
       }
     ],
@@ -3612,57 +3612,57 @@
     ],
     "counters": [
       {
-        "name": "Winston",
+        "name": "Anran",
         "score": 20
       },
-      {
-        "name": "Doctrine",
-        "score": 20
-      },
-      {
-        "name": "Zarya",
-        "score": 20
-      }
-    ],
-    "countered_by": [
-      {
-        "name": "Winston",
-        "score": 20
-      },
-      {
-        "name": "Zarya",
-        "score": 20
-      },
-      {
-        "name": "Doctrine",
-        "score": 20
-      }
-    ],
-    "best_synergies": [
       {
         "name": "Juno",
         "score": 20
       },
       {
+        "name": "Jetpack Cat",
+        "score": 10
+      }
+    ],
+    "countered_by": [
+      {
+        "name": "Genji",
+        "score": 20
+      },
+      {
+        "name": "Lifeweaver",
+        "score": 20
+      },
+      {
+        "name": "D.Va",
+        "score": 10
+      }
+    ],
+    "best_synergies": [
+      {
         "name": "Zarya",
         "score": 20
       },
       {
-        "name": "Roadhog",
+        "name": "Juno",
+        "score": 20
+      },
+      {
+        "name": "Mauga",
         "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Emre",
+        "name": "Soldier: 76",
         "score": -20
       },
       {
-        "name": "Torbjörn",
+        "name": "Doomfist",
         "score": -20
       },
       {
-        "name": "Sombra",
+        "name": "Orisa",
         "score": -20
       }
     ],
@@ -3696,35 +3696,7 @@
     ],
     "counters": [
       {
-        "name": "Widowmaker",
-        "score": 20
-      },
-      {
-        "name": "Venture",
-        "score": 20
-      },
-      {
-        "name": "Vendetta",
-        "score": 20
-      }
-    ],
-    "countered_by": [
-      {
-        "name": "Widowmaker",
-        "score": 20
-      },
-      {
-        "name": "Orisa",
-        "score": 20
-      },
-      {
-        "name": "Tracer",
-        "score": 20
-      }
-    ],
-    "best_synergies": [
-      {
-        "name": "Lúcio",
+        "name": "Domina",
         "score": 20
       },
       {
@@ -3732,21 +3704,49 @@
         "score": 20
       },
       {
-        "name": "Ramattra",
+        "name": "Lifeweaver",
+        "score": 20
+      }
+    ],
+    "countered_by": [
+      {
+        "name": "Roadhog",
+        "score": 20
+      },
+      {
+        "name": "Genji",
+        "score": 20
+      },
+      {
+        "name": "Hanzo",
+        "score": 20
+      }
+    ],
+    "best_synergies": [
+      {
+        "name": "Cassidy",
+        "score": 20
+      },
+      {
+        "name": "Mei",
+        "score": 20
+      },
+      {
+        "name": "Lúcio",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Reaper",
-        "score": -20
-      },
-      {
-        "name": "Tracer",
-        "score": -20
-      },
-      {
         "name": "Ashe",
+        "score": -20
+      },
+      {
+        "name": "Winston",
+        "score": -20
+      },
+      {
+        "name": "D.Mon",
         "score": -20
       }
     ],
@@ -3780,29 +3780,29 @@
     ],
     "counters": [
       {
-        "name": "Junkrat",
+        "name": "Winston",
         "score": 20
       },
       {
-        "name": "Torbjörn",
+        "name": "Brigitte",
         "score": 20
       },
       {
-        "name": "Ashe",
+        "name": "Lifeweaver",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Junkrat",
+        "name": "Sombra",
+        "score": 20
+      },
+      {
+        "name": "Orisa",
         "score": 20
       },
       {
         "name": "Ramattra",
-        "score": 20
-      },
-      {
-        "name": "Torbjörn",
         "score": 20
       }
     ],
@@ -3812,25 +3812,25 @@
         "score": 20
       },
       {
-        "name": "Orisa",
+        "name": "Sigma",
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Moira",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Torbjörn",
-        "score": -20
-      },
-      {
         "name": "Mei",
         "score": -20
       },
       {
-        "name": "Emre",
+        "name": "Winston",
+        "score": -20
+      },
+      {
+        "name": "Roadhog",
         "score": -20
       }
     ],
@@ -3867,57 +3867,57 @@
     ],
     "counters": [
       {
-        "name": "Venture",
+        "name": "Wuyang",
         "score": 20
       },
       {
-        "name": "Shion",
+        "name": "Illari",
         "score": 20
       },
       {
-        "name": "Sombra",
-        "score": 20
+        "name": "Hazard",
+        "score": 10
       }
     ],
     "countered_by": [
       {
-        "name": "Shion",
+        "name": "Zenyatta",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Jetpack Cat",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "Juno",
         "score": 20
       }
     ],
     "best_synergies": [
-      {
-        "name": "Lúcio",
-        "score": 20
-      },
       {
         "name": "Doomfist",
         "score": 20
       },
       {
         "name": "Roadhog",
-        "score": 10
+        "score": 20
+      },
+      {
+        "name": "Lúcio",
+        "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Shion",
+        "name": "Zarya",
         "score": -20
       },
       {
-        "name": "Soldier: 76",
+        "name": "Juno",
         "score": -20
       },
       {
-        "name": "Domina",
+        "name": "Ramattra",
         "score": -20
       }
     ],
@@ -3955,58 +3955,58 @@
     ],
     "counters": [
       {
-        "name": "Doctrine",
+        "name": "Bastion",
         "score": 20
       },
       {
-        "name": "Vendetta",
+        "name": "Ashe",
         "score": 20
       },
       {
-        "name": "D.Mon",
-        "score": 20
+        "name": "Juno",
+        "score": 10
       }
     ],
     "countered_by": [
       {
-        "name": "Doctrine",
+        "name": "Genji",
         "score": 20
       },
       {
-        "name": "Vendetta",
-        "score": 20
+        "name": "Kiriko",
+        "score": 10
       },
       {
-        "name": "Widowmaker",
-        "score": 20
+        "name": "Wrecking Ball",
+        "score": 0
       }
     ],
     "best_synergies": [
       {
-        "name": "D.Mon",
+        "name": "Lúcio",
         "score": 20
       },
       {
-        "name": "Jetpack Cat",
+        "name": "Ana",
         "score": 20
       },
       {
-        "name": "Wrecking Ball",
+        "name": "Roadhog",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Genji",
-        "score": -20
+        "name": "Doomfist",
+        "score": -10
       },
       {
-        "name": "Junkrat",
-        "score": -20
+        "name": "Reaper",
+        "score": -10
       },
       {
-        "name": "Hanzo",
-        "score": -20
+        "name": "Anran",
+        "score": 0
       }
     ],
     "best_maps": [
@@ -4038,39 +4038,25 @@
     ],
     "counters": [
       {
-        "name": "Brigitte",
+        "name": "Mauga",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Hanzo",
         "score": 20
       },
       {
-        "name": "D.Va",
-        "score": 20
+        "name": "Kiriko",
+        "score": 10
       }
     ],
     "countered_by": [
       {
-        "name": "Brigitte",
+        "name": "Sigma",
         "score": 20
       },
       {
-        "name": "D.Va",
-        "score": 20
-      },
-      {
-        "name": "Venture",
-        "score": 20
-      }
-    ],
-    "best_synergies": [
-      {
-        "name": "Juno",
-        "score": 20
-      },
-      {
-        "name": "Anran",
+        "name": "Bastion",
         "score": 20
       },
       {
@@ -4078,18 +4064,32 @@
         "score": 20
       }
     ],
+    "best_synergies": [
+      {
+        "name": "Anran",
+        "score": 20
+      },
+      {
+        "name": "Zenyatta",
+        "score": 10
+      },
+      {
+        "name": "Wuyang",
+        "score": 10
+      }
+    ],
     "worst_synergies": [
       {
-        "name": "Junkrat",
+        "name": "Kiriko",
         "score": -20
       },
       {
-        "name": "Mei",
+        "name": "Shion",
         "score": -20
       },
       {
-        "name": "Echo",
-        "score": -20
+        "name": "Vendetta",
+        "score": -10
       }
     ],
     "best_maps": [
@@ -4124,57 +4124,57 @@
     ],
     "counters": [
       {
-        "name": "Symmetra",
+        "name": "Reaper",
         "score": 20
       },
       {
-        "name": "D.Mon",
+        "name": "Torbjörn",
         "score": 20
       },
       {
-        "name": "Freja",
+        "name": "Bastion",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Symmetra",
-        "score": 20
-      },
-      {
-        "name": "D.Mon",
-        "score": 20
-      },
-      {
-        "name": "Doomfist",
-        "score": 20
-      }
-    ],
-    "best_synergies": [
-      {
-        "name": "Brigitte",
-        "score": 20
-      },
-      {
-        "name": "Doctrine",
+        "name": "Sierra",
         "score": 20
       },
       {
         "name": "Sojourn",
         "score": 20
+      },
+      {
+        "name": "Tracer",
+        "score": 20
+      }
+    ],
+    "best_synergies": [
+      {
+        "name": "Anran",
+        "score": 20
+      },
+      {
+        "name": "Reinhardt",
+        "score": 20
+      },
+      {
+        "name": "Lúcio",
+        "score": 10
       }
     ],
     "worst_synergies": [
       {
-        "name": "Hazard",
+        "name": "Genji",
         "score": -20
       },
       {
-        "name": "Roadhog",
+        "name": "Tracer",
         "score": -20
       },
       {
-        "name": "Domina",
+        "name": "Torbjörn",
         "score": -20
       }
     ],
@@ -4209,29 +4209,29 @@
     ],
     "counters": [
       {
-        "name": "Sigma",
+        "name": "Reinhardt",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Sojourn",
         "score": 20
       },
       {
-        "name": "Ashe",
+        "name": "Mizuki",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Sigma",
+        "name": "Anran",
         "score": 20
       },
       {
-        "name": "Ashe",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Illari",
+        "name": "Torbjörn",
         "score": 20
       }
     ],
@@ -4241,25 +4241,25 @@
         "score": 20
       },
       {
-        "name": "Reaper",
+        "name": "Tracer",
         "score": 20
       },
       {
-        "name": "Lúcio",
+        "name": "Reaper",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Roadhog",
+        "name": "Soldier: 76",
         "score": -20
       },
       {
-        "name": "Hazard",
+        "name": "Shion",
         "score": -20
       },
       {
-        "name": "Sigma",
+        "name": "Pharah",
         "score": -20
       }
     ],
@@ -4292,43 +4292,43 @@
     ],
     "counters": [
       {
-        "name": "Echo",
+        "name": "Bastion",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Mei",
         "score": 20
       },
       {
-        "name": "Reinhardt",
+        "name": "Illari",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Echo",
+        "name": "Junkrat",
         "score": 20
       },
       {
-        "name": "Reinhardt",
+        "name": "Junker Queen",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Orisa",
         "score": 20
       }
     ],
     "best_synergies": [
       {
-        "name": "Widowmaker",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Sierra",
-        "score": 10
+        "name": "Sombra",
+        "score": 20
       },
       {
-        "name": "Doomfist",
+        "name": "Mercy",
         "score": 10
       }
     ],
@@ -4338,11 +4338,11 @@
         "score": -20
       },
       {
-        "name": "Brigitte",
+        "name": "Junker Queen",
         "score": -20
       },
       {
-        "name": "Torbjörn",
+        "name": "Vendetta",
         "score": -20
       }
     ],
@@ -4375,44 +4375,44 @@
     ],
     "counters": [
       {
-        "name": "Symmetra",
+        "name": "D.Va",
         "score": 20
       },
       {
-        "name": "Sombra",
+        "name": "Orisa",
         "score": 20
       },
       {
-        "name": "Venture",
+        "name": "Emre",
         "score": 20
       }
     ],
     "countered_by": [
       {
-        "name": "Symmetra",
+        "name": "Bastion",
         "score": 20
       },
       {
-        "name": "Genji",
+        "name": "Illari",
         "score": 20
       },
       {
-        "name": "Sombra",
-        "score": 20
+        "name": "Doctrine",
+        "score": 10
       }
     ],
     "best_synergies": [
       {
         "name": "Symmetra",
-        "score": 10
-      },
-      {
-        "name": "Ashe",
-        "score": 10
+        "score": 20
       },
       {
         "name": "Mei",
-        "score": 10
+        "score": 20
+      },
+      {
+        "name": "Jetpack Cat",
+        "score": 20
       }
     ],
     "worst_synergies": [
@@ -4421,11 +4421,11 @@
         "score": -20
       },
       {
-        "name": "Sigma",
+        "name": "Vendetta",
         "score": -20
       },
       {
-        "name": "Winston",
+        "name": "Baptiste",
         "score": -20
       }
     ],
@@ -4458,11 +4458,11 @@
     ],
     "counters": [
       {
-        "name": "D.Mon",
+        "name": "Domina",
         "score": 20
       },
       {
-        "name": "Doctrine",
+        "name": "Vendetta",
         "score": 20
       },
       {
@@ -4472,44 +4472,44 @@
     ],
     "countered_by": [
       {
-        "name": "D.Mon",
+        "name": "Freja",
         "score": 20
       },
       {
-        "name": "Doctrine",
-        "score": 20
+        "name": "Anran",
+        "score": 10
       },
       {
-        "name": "Sombra",
-        "score": 20
+        "name": "Jetpack Cat",
+        "score": 10
       }
     ],
     "best_synergies": [
+      {
+        "name": "Kiriko",
+        "score": 20
+      },
       {
         "name": "Ashe",
         "score": 20
       },
       {
-        "name": "Reaper",
-        "score": 20
-      },
-      {
-        "name": "Tracer",
+        "name": "Junker Queen",
         "score": 20
       }
     ],
     "worst_synergies": [
       {
-        "name": "Baptiste",
+        "name": "Mei",
         "score": -20
       },
       {
-        "name": "Lifeweaver",
-        "score": -20
+        "name": "Mizuki",
+        "score": -10
       },
       {
-        "name": "D.Mon",
-        "score": -20
+        "name": "Domina",
+        "score": 0
       }
     ],
     "best_maps": [
