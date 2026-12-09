@@ -198,6 +198,17 @@
     "side-echo-img": "images/heroes/tank/hazard-side-echo.webp"
   },
   {
+    "name": "Hudson",
+    "white-img": "images/heroes/damage/hudson-white.webp",
+    "white-echo-img": "images/heroes/damage/hudson-echo.webp",
+    "profile-img": "images/heroes/damage/hudson-profile.webp",
+    "profile-echo-img": "images/heroes/damage/hudson-profile-echo.webp",
+    "art-img": "images/heroes/damage/hudson-art.webp",
+    "art-echo-img": "images/heroes/damage/hudson-art-echo.webp",
+    "side-img": "images/heroes/damage/hudson-side.webp",
+    "side-echo-img": "images/heroes/damage/hudson-side-echo.webp"
+  },
+  {
     "name": "Illari",
     "white-img": "images/heroes/support/illari-white.webp",
     "white-echo-img": "images/heroes/support/illari-echo.webp",
