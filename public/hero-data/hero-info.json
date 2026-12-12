@@ -78,8 +78,8 @@
       "Havana"
     ],
     "worst_maps": [
-      "Esperança",
       "Oasis",
+      "Antarctic Peninsula",
       "Suravasa"
     ]
   },
@@ -156,14 +156,14 @@
       }
     ],
     "best_maps": [
-      "Colosseo",
-      "Aatlis",
-      "Esperança"
+      "Samoa",
+      "Suravasa",
+      "New Junk City"
     ],
     "worst_maps": [
-      "Rialto",
-      "King's Row",
-      "Circuit Royal"
+      "New Queen Street",
+      "Watchpoint: Grímsvötn",
+      "Numbani"
     ]
   },
   {
@@ -241,12 +241,12 @@
     ],
     "best_maps": [
       "Circuit Royal",
-      "Watchpoint: Gibraltar",
-      "Junkertown"
+      "Junkertown",
+      "Watchpoint: Gibraltar"
     ],
     "worst_maps": [
+      "Oasis",
       "Nepal",
-      "Ilios",
       "Lijiang Tower"
     ]
   },
@@ -324,13 +324,13 @@
       }
     ],
     "best_maps": [
-      "Numbani",
-      "King's Row",
-      "Route 66"
+      "Paraíso",
+      "Route 66",
+      "Numbani"
     ],
     "worst_maps": [
-      "Esperança",
-      "Aatlis",
+      "New Junk City",
+      "Lijiang Tower",
       "Colosseo"
     ]
   },
@@ -405,8 +405,8 @@
       }
     ],
     "best_maps": [
-      "Watchpoint: Grímsvötn",
       "Neon Junction",
+      "Eichenwalde",
       "King's Row"
     ],
     "worst_maps": [
@@ -487,14 +487,14 @@
       }
     ],
     "best_maps": [
+      "Nepal",
       "Aatlis",
-      "New Junk City",
-      "Samoa"
+      "Busan"
     ],
     "worst_maps": [
-      "Hollywood",
-      "Numbani",
-      "Blizzard World"
+      "Blizzard World",
+      "Havana",
+      "Circuit Royal"
     ]
   },
   {
@@ -571,14 +571,14 @@
       }
     ],
     "best_maps": [
-      "Antarctic Peninsula",
+      "Busan",
       "Oasis",
-      "Samoa"
+      "Antarctic Peninsula"
     ],
     "worst_maps": [
-      "King's Row",
-      "Rialto",
-      "Blizzard World"
+      "Paraíso",
+      "Watchpoint: Gibraltar",
+      "King's Row"
     ]
   },
   {
@@ -654,14 +654,14 @@
       }
     ],
     "best_maps": [
-      "Numbani",
       "Watchpoint: Gibraltar",
-      "Dorado"
+      "Route 66",
+      "Numbani"
     ],
     "worst_maps": [
-      "Watchpoint: Grímsvötn",
-      "Lijiang Tower",
-      "Neon Junction"
+      "Havana",
+      "Neon Junction",
+      "Watchpoint: Grímsvötn"
     ]
   },
   {
@@ -739,14 +739,14 @@
       }
     ],
     "best_maps": [
+      "Busan",
       "New Junk City",
-      "Aatlis",
-      "Busan"
+      "Aatlis"
     ],
     "worst_maps": [
-      "King's Row",
-      "Rialto",
-      "Blizzard World"
+      "Eichenwalde",
+      "Blizzard World",
+      "Circuit Royal"
     ]
   },
   {
@@ -830,14 +830,14 @@
       }
     ],
     "best_maps": [
-      "Watchpoint: Grímsvötn",
-      "Neon Junction",
-      "Shambali Monastery"
+      "Shambali Monastery",
+      "Watchpoint: Gibraltar",
+      "Junkertown"
     ],
     "worst_maps": [
-      "Lijiang Tower",
-      "Nepal",
-      "Ilios"
+      "New Junk City",
+      "Aatlis",
+      "Nepal"
     ]
   },
   {
@@ -913,13 +913,13 @@
       }
     ],
     "best_maps": [
-      "Havana",
       "Circuit Royal",
-      "Rialto"
+      "Rialto",
+      "Havana"
     ],
     "worst_maps": [
-      "Colosseo",
-      "New Junk City",
+      "New Queen Street",
+      "Busan",
       "Aatlis"
     ]
   },
@@ -999,11 +999,11 @@
     "best_maps": [
       "Colosseo",
       "Suravasa",
-      "Lijiang Tower"
+      "Esperança"
     ],
     "worst_maps": [
+      "Rialto",
       "Route 66",
-      "Hollywood",
       "Junkertown"
     ]
   },
@@ -1084,9 +1084,9 @@
       "Numbani"
     ],
     "worst_maps": [
+      "Route 66",
       "Havana",
-      "Neon Junction",
-      "Midtown"
+      "Neon Junction"
     ]
   },
   {
@@ -1162,13 +1162,13 @@
       }
     ],
     "best_maps": [
-      "Numbani",
+      "Paraíso",
       "Blizzard World",
-      "Dorado"
+      "Havana"
     ],
     "worst_maps": [
-      "Nepal",
-      "Lijiang Tower",
+      "Eichenwalde",
+      "Antarctic Peninsula",
       "Ilios"
     ]
   },
@@ -1244,13 +1244,13 @@
     ],
     "best_maps": [
       "Dorado",
-      "Paraíso",
-      "Route 66"
+      "Shambali Monastery",
+      "Blizzard World"
     ],
     "worst_maps": [
-      "Neon Junction",
-      "Samoa",
-      "Aatlis"
+      "Rialto",
+      "Aatlis",
+      "Oasis"
     ]
   },
   {
@@ -1326,13 +1326,13 @@
     ],
     "best_maps": [
       "Colosseo",
-      "Suravasa",
-      "Aatlis"
+      "Aatlis",
+      "Oasis"
     ],
     "worst_maps": [
-      "Circuit Royal",
-      "Watchpoint: Grímsvötn",
-      "Havana"
+      "Neon Junction",
+      "Havana",
+      "Blizzard World"
     ]
   },
   {
@@ -1406,14 +1406,14 @@
       }
     ],
     "best_maps": [
-      "Midtown",
+      "Neon Junction",
       "Watchpoint: Grímsvötn",
       "King's Row"
     ],
     "worst_maps": [
-      "Ilios",
-      "Esperança",
-      "Busan"
+      "Busan",
+      "Suravasa",
+      "Aatlis"
     ]
   },
   {
@@ -1494,14 +1494,14 @@
       }
     ],
     "best_maps": [
-      "Aatlis",
-      "Ilios",
-      "Nepal"
+      "Dorado",
+      "Nepal",
+      "Aatlis"
     ],
     "worst_maps": [
-      "Neon Junction",
-      "Midtown",
-      "Havana"
+      "Circuit Royal",
+      "King's Row",
+      "Junkertown"
     ]
   },
   {
@@ -1581,13 +1581,13 @@
     ],
     "best_maps": [
       "Colosseo",
-      "Suravasa",
-      "Lijiang Tower"
+      "Aatlis",
+      "Oasis"
     ],
     "worst_maps": [
-      "Route 66",
-      "Hollywood",
-      "Junkertown"
+      "Neon Junction",
+      "Circuit Royal",
+      "Blizzard World"
     ]
   },
   {
@@ -1663,14 +1663,14 @@
       }
     ],
     "best_maps": [
-      "Hollywood",
-      "Blizzard World",
-      "Route 66"
+      "King's Row",
+      "Midtown",
+      "Hollywood"
     ],
     "worst_maps": [
-      "New Queen Street",
-      "Ilios",
-      "Busan"
+      "Lijiang Tower",
+      "Busan",
+      "New Junk City"
     ]
   },
   {
@@ -1747,13 +1747,13 @@
       }
     ],
     "best_maps": [
+      "Lijiang Tower",
       "Eichenwalde",
-      "Ilios",
-      "Lijiang Tower"
+      "Ilios"
     ],
     "worst_maps": [
-      "New Queen Street",
-      "Midtown",
+      "Numbani",
+      "Havana",
       "Neon Junction"
     ]
   },
@@ -1833,13 +1833,13 @@
     ],
     "best_maps": [
       "New Junk City",
-      "Aatlis",
-      "Runasapi"
+      "Samoa",
+      "Aatlis"
     ],
     "worst_maps": [
-      "Watchpoint: Gibraltar",
-      "Numbani",
-      "Blizzard World"
+      "Havana",
+      "Hollywood",
+      "Dorado"
     ]
   },
   {
@@ -1914,12 +1914,12 @@
     ],
     "best_maps": [
       "Eichenwalde",
-      "Watchpoint: Grímsvötn",
-      "King's Row"
+      "King's Row",
+      "Watchpoint: Grímsvötn"
     ],
     "worst_maps": [
-      "Junkertown",
       "New Queen Street",
+      "Colosseo",
       "Busan"
     ]
   },
@@ -1996,14 +1996,14 @@
       }
     ],
     "best_maps": [
-      "Numbani",
       "Runasapi",
+      "Numbani",
       "Esperança"
     ],
     "worst_maps": [
-      "Rialto",
       "Eichenwalde",
-      "Nepal"
+      "Paraíso",
+      "Rialto"
     ]
   },
   {
@@ -2080,13 +2080,13 @@
       }
     ],
     "best_maps": [
-      "Antarctic Peninsula",
-      "Busan",
-      "New Queen Street"
+      "Esperança",
+      "New Junk City",
+      "Busan"
     ],
     "worst_maps": [
-      "Circuit Royal",
-      "Eichenwalde",
+      "Hollywood",
+      "Neon Junction",
       "Route 66"
     ]
   },
@@ -2164,14 +2164,14 @@
       }
     ],
     "best_maps": [
-      "Dorado",
       "Watchpoint: Gibraltar",
-      "Numbani"
+      "Dorado",
+      "Havana"
     ],
     "worst_maps": [
-      "Lijiang Tower",
-      "Suravasa",
-      "Nepal"
+      "Antarctic Peninsula",
+      "Nepal",
+      "Oasis"
     ]
   },
   {
@@ -2250,12 +2250,12 @@
     "best_maps": [
       "Ilios",
       "Lijiang Tower",
-      "Nepal"
+      "Colosseo"
     ],
     "worst_maps": [
       "Watchpoint: Gibraltar",
-      "Junkertown",
-      "Hollywood"
+      "Dorado",
+      "King's Row"
     ]
   },
   {
@@ -2334,14 +2334,14 @@
       }
     ],
     "best_maps": [
-      "Antarctic Peninsula",
       "Samoa",
-      "Busan"
+      "Antarctic Peninsula",
+      "Suravasa"
     ],
     "worst_maps": [
+      "Rialto",
       "Paraíso",
-      "Hollywood",
-      "Eichenwalde"
+      "Dorado"
     ]
   },
   {
@@ -2420,12 +2420,12 @@
     ],
     "best_maps": [
       "King's Row",
-      "Shambali Monastery",
-      "Neon Junction"
+      "Neon Junction",
+      "Eichenwalde"
     ],
     "worst_maps": [
+      "Aatlis",
       "Ilios",
-      "Watchpoint: Gibraltar",
       "Colosseo"
     ]
   },
@@ -2503,14 +2503,14 @@
       }
     ],
     "best_maps": [
-      "Route 66",
-      "Blizzard World",
-      "Numbani"
+      "Dorado",
+      "Paraíso",
+      "Route 66"
     ],
     "worst_maps": [
-      "Busan",
-      "Antarctic Peninsula",
-      "Samoa"
+      "Lijiang Tower",
+      "Samoa",
+      "Busan"
     ]
   },
   {
@@ -2588,14 +2588,14 @@
       }
     ],
     "best_maps": [
-      "Antarctic Peninsula",
-      "Oasis",
-      "Neon Junction"
+      "Lijiang Tower",
+      "Samoa",
+      "Nepal"
     ],
     "worst_maps": [
-      "Numbani",
-      "Esperança",
-      "Colosseo"
+      "Blizzard World",
+      "Colosseo",
+      "Junkertown"
     ]
   },
   {
@@ -2670,13 +2670,13 @@
     ],
     "best_maps": [
       "Nepal",
-      "Busan",
+      "Samoa",
       "Oasis"
     ],
     "worst_maps": [
       "Watchpoint: Grímsvötn",
       "Colosseo",
-      "Rialto"
+      "Route 66"
     ]
   },
   {
@@ -2750,13 +2750,13 @@
       }
     ],
     "best_maps": [
-      "Havana",
-      "Rialto",
-      "Lijiang Tower"
+      "Nepal",
+      "Shambali Monastery",
+      "Havana"
     ],
     "worst_maps": [
+      "Runasapi",
       "Colosseo",
-      "Esperança",
       "Suravasa"
     ]
   },
@@ -2831,14 +2831,14 @@
       }
     ],
     "best_maps": [
-      "Lijiang Tower",
       "Ilios",
+      "Lijiang Tower",
       "Eichenwalde"
     ],
     "worst_maps": [
-      "Junkertown",
       "Havana",
-      "Midtown"
+      "Neon Junction",
+      "Junkertown"
     ]
   },
   {
@@ -2914,12 +2914,12 @@
       }
     ],
     "best_maps": [
+      "Neon Junction",
       "Shambali Monastery",
-      "Paraíso",
-      "Blizzard World"
+      "Circuit Royal"
     ],
     "worst_maps": [
-      "New Queen Street",
+      "Esperança",
       "Colosseo",
       "Runasapi"
     ]
@@ -2996,14 +2996,14 @@
       }
     ],
     "best_maps": [
+      "Dorado",
       "Ilios",
-      "Samoa",
-      "Dorado"
+      "New Junk City"
     ],
     "worst_maps": [
-      "Blizzard World",
-      "Shambali Monastery",
-      "Circuit Royal"
+      "Circuit Royal",
+      "Havana",
+      "Shambali Monastery"
     ]
   },
   {
@@ -3083,12 +3083,12 @@
     "best_maps": [
       "King's Row",
       "Eichenwalde",
-      "Neon Junction"
+      "Shambali Monastery"
     ],
     "worst_maps": [
-      "Numbani",
-      "Junkertown",
-      "Watchpoint: Gibraltar"
+      "Watchpoint: Gibraltar",
+      "Dorado",
+      "Numbani"
     ]
   },
   {
@@ -3169,9 +3169,9 @@
       "Nepal"
     ],
     "worst_maps": [
-      "New Queen Street",
-      "Colosseo",
-      "Esperança"
+      "Havana",
+      "Hollywood",
+      "Colosseo"
     ]
   },
   {
@@ -3250,14 +3250,14 @@
       }
     ],
     "best_maps": [
-      "Watchpoint: Gibraltar",
       "Numbani",
-      "Route 66"
+      "Junkertown",
+      "Paraíso"
     ],
     "worst_maps": [
-      "Ilios",
-      "New Junk City",
-      "Aatlis"
+      "Suravasa",
+      "Aatlis",
+      "Ilios"
     ]
   },
   {
@@ -3337,12 +3337,12 @@
     "best_maps": [
       "Circuit Royal",
       "Havana",
-      "Shambali Monastery"
+      "Hollywood"
     ],
     "worst_maps": [
-      "New Queen Street",
-      "Suravasa",
-      "Lijiang Tower"
+      "Lijiang Tower",
+      "New Junk City",
+      "Aatlis"
     ]
   },
   {
@@ -3416,14 +3416,14 @@
       }
     ],
     "best_maps": [
-      "Aatlis",
       "New Junk City",
+      "Aatlis",
       "Runasapi"
     ],
     "worst_maps": [
-      "Eichenwalde",
-      "King's Row",
-      "Circuit Royal"
+      "Hollywood",
+      "Circuit Royal",
+      "Dorado"
     ]
   },
   {
@@ -3502,13 +3502,13 @@
     ],
     "best_maps": [
       "Midtown",
-      "Circuit Royal",
-      "Watchpoint: Grímsvötn"
+      "Watchpoint: Grímsvötn",
+      "New Junk City"
     ],
     "worst_maps": [
-      "Ilios",
       "Watchpoint: Gibraltar",
-      "Dorado"
+      "Dorado",
+      "Ilios"
     ]
   },
   {
@@ -3587,11 +3587,11 @@
     "best_maps": [
       "New Queen Street",
       "Runasapi",
-      "Esperança"
+      "Busan"
     ],
     "worst_maps": [
-      "Hollywood",
       "Eichenwalde",
+      "Ilios",
       "King's Row"
     ]
   },
@@ -3669,14 +3669,14 @@
       }
     ],
     "best_maps": [
+      "Suravasa",
       "Esperança",
-      "New Queen Street",
-      "Colosseo"
+      "Runasapi"
     ],
     "worst_maps": [
+      "Watchpoint: Grímsvötn",
       "King's Row",
-      "Circuit Royal",
-      "Shambali Monastery"
+      "Neon Junction"
     ]
   },
   {
@@ -3758,9 +3758,9 @@
       "Samoa"
     ],
     "worst_maps": [
-      "Watchpoint: Grímsvötn",
+      "Junkertown",
       "Rialto",
-      "Route 66"
+      "Watchpoint: Grímsvötn"
     ]
   },
   {
@@ -3837,13 +3837,13 @@
       }
     ],
     "best_maps": [
-      "Busan",
       "Eichenwalde",
-      "Samoa"
+      "Neon Junction",
+      "Busan"
     ],
     "worst_maps": [
-      "Dorado",
       "Watchpoint: Gibraltar",
+      "Runasapi",
       "Colosseo"
     ]
   },
@@ -3922,13 +3922,13 @@
     ],
     "best_maps": [
       "Colosseo",
-      "Runasapi",
-      "New Queen Street"
+      "Aatlis",
+      "Runasapi"
     ],
     "worst_maps": [
-      "King's Row",
-      "Dorado",
-      "Circuit Royal"
+      "Circuit Royal",
+      "Midtown",
+      "Dorado"
     ]
   },
   {
@@ -4008,13 +4008,13 @@
       }
     ],
     "best_maps": [
-      "Aatlis",
       "Colosseo",
-      "New Junk City"
+      "Aatlis",
+      "Hollywood"
     ],
     "worst_maps": [
-      "Havana",
-      "Neon Junction",
+      "Rialto",
+      "Midtown",
       "Circuit Royal"
     ]
   },
@@ -4096,14 +4096,14 @@
       }
     ],
     "best_maps": [
-      "Neon Junction",
+      "Hollywood",
       "Aatlis",
-      "Lijiang Tower"
+      "Esperança"
     ],
     "worst_maps": [
-      "Circuit Royal",
-      "Busan",
-      "Numbani"
+      "Suravasa",
+      "Shambali Monastery",
+      "Route 66"
     ]
   },
   {
@@ -4180,12 +4180,12 @@
     ],
     "best_maps": [
       "King's Row",
-      "Havana",
-      "Rialto"
+      "Watchpoint: Gibraltar",
+      "Circuit Royal"
     ],
     "worst_maps": [
-      "Suravasa",
-      "Nepal",
+      "Antarctic Peninsula",
+      "Samoa",
       "Oasis"
     ]
   },
@@ -4271,7 +4271,7 @@
     ],
     "worst_maps": [
       "Neon Junction",
-      "Midtown",
+      "Eichenwalde",
       "Watchpoint: Grímsvötn"
     ]
   },
@@ -4350,14 +4350,14 @@
       }
     ],
     "best_maps": [
-      "Junkertown",
       "Colosseo",
-      "Route 66"
+      "Route 66",
+      "New Junk City"
     ],
     "worst_maps": [
-      "Nepal",
-      "Oasis",
-      "Samoa"
+      "Paraíso",
+      "Antarctic Peninsula",
+      "Circuit Royal"
     ]
   },
   {
@@ -4433,14 +4433,14 @@
       }
     ],
     "best_maps": [
-      "Rialto",
       "Neon Junction",
-      "Paraíso"
+      "Shambali Monastery",
+      "Runasapi"
     ],
     "worst_maps": [
-      "Ilios",
-      "Lijiang Tower",
-      "Oasis"
+      "Oasis",
+      "Hollywood",
+      "Ilios"
     ]
   },
   {
@@ -4516,14 +4516,14 @@
       }
     ],
     "best_maps": [
+      "Neon Junction",
       "King's Row",
-      "Antarctic Peninsula",
-      "Hollywood"
+      "Antarctic Peninsula"
     ],
     "worst_maps": [
-      "Esperança",
+      "Watchpoint: Gibraltar",
       "Ilios",
-      "Dorado"
+      "New Queen Street"
     ]
   },
   {
@@ -4600,13 +4600,13 @@
     ],
     "best_maps": [
       "Havana",
-      "Rialto",
-      "King's Row"
+      "Circuit Royal",
+      "Neon Junction"
     ],
     "worst_maps": [
-      "Samoa",
       "Aatlis",
-      "Oasis"
+      "Ilios",
+      "Esperança"
     ]
   }
 ]
