@@ -135,7 +135,7 @@
       },
       "Dorado": {
         "A": 10,
-        "B": 0,
+        "B": -10,
         "C": 0
       },
       "Junkertown": {
@@ -447,7 +447,7 @@
         "C": 0
       },
       "Midtown": {
-        "A": -20,
+        "A": -10,
         "B": 0,
         "C": 0
       },
@@ -510,8 +510,8 @@
       },
       "Rialto": {
         "A": -10,
-        "B": -10,
-        "C": -10
+        "B": 0,
+        "C": 0
       },
       "Route 66": {
         "A": 0,
@@ -663,14 +663,14 @@
         "Well": -20
       },
       "Lijiang Tower": {
-        "Night Market": -10,
+        "Night Market": 0,
         "Garden": 0,
         "Control Center": 0
       },
       "Nepal": {
         "Village": -20,
         "Sanctum": -20,
-        "Shrine": -10
+        "Shrine": -20
       },
       "Oasis": {
         "City Center": 0,
@@ -874,9 +874,9 @@
         "C": 20
       },
       "Rialto": {
-        "A": 20,
-        "B": 20,
-        "C": 20
+        "A": 10,
+        "B": 10,
+        "C": 10
       },
       "Route 66": {
         "A": 0,
@@ -1624,7 +1624,7 @@
         "C": 10
       },
       "Havana": {
-        "A": 0,
+        "A": 10,
         "B": 10,
         "C": 10
       },
@@ -1754,7 +1754,7 @@
     "Control": {
       "Ilios": {
         "Ruins": 0,
-        "Lighthouse": -20,
+        "Lighthouse": 0,
         "Well": 0
       },
       "Lijiang Tower": {
@@ -1769,7 +1769,7 @@
       },
       "Oasis": {
         "City Center": 10,
-        "Gardens": 20,
+        "Gardens": 10,
         "University": 0
       },
       "Antarctic Peninsula": {
@@ -1862,7 +1862,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": -20,
+        "A": -10,
         "B": -20,
         "C": -20
       },
@@ -1903,7 +1903,7 @@
       },
       "King's Row": {
         "A": 0,
-        "B": 0,
+        "B": -10,
         "C": -10
       },
       "Midtown": {
@@ -2129,12 +2129,12 @@
       },
       "Nepal": {
         "Village": 10,
-        "Sanctum": 10,
+        "Sanctum": 0,
         "Shrine": 0
       },
       "Oasis": {
-        "City Center": 10,
-        "Gardens": 10,
+        "City Center": 0,
+        "Gardens": 0,
         "University": 10
       },
       "Antarctic Peninsula": {
@@ -2218,7 +2218,7 @@
       },
       "Dorado": {
         "A": 10,
-        "B": 0,
+        "B": -10,
         "C": 0
       },
       "Junkertown": {
@@ -2252,8 +2252,8 @@
         "C": 0
       },
       "Blizzard World": {
-        "A": -10,
-        "B": -10,
+        "A": -20,
+        "B": -20,
         "C": 0
       },
       "Eichenwalde": {
@@ -2495,12 +2495,12 @@
       "Nepal": {
         "Village": 0,
         "Sanctum": 10,
-        "Shrine": 10
+        "Shrine": 20
       },
       "Oasis": {
         "City Center": 20,
-        "Gardens": 20,
-        "University": 20
+        "Gardens": 0,
+        "University": 0
       },
       "Antarctic Peninsula": {
         "Drilling Rig": 20,
@@ -2811,7 +2811,7 @@
         "Gardens": 10,
         "Palace": 10,
         "Temple": 10,
-        "Ruins": 10
+        "Ruins": 20
       }
     },
     "A-Team": {
@@ -2864,7 +2864,7 @@
       },
       "Oasis": {
         "City Center": 10,
-        "Gardens": 10,
+        "Gardens": 0,
         "University": 0
       },
       "Antarctic Peninsula": {
@@ -2880,7 +2880,7 @@
       "Busan": {
         "Sanctuary": 0,
         "Downtown": 0,
-        "MEKA Base": 0
+        "MEKA Base": 10
       }
     },
     "Maps": {
@@ -2957,7 +2957,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": 0,
+        "A": 10,
         "B": -10,
         "C": 0
       },
@@ -3064,7 +3064,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": 0,
+        "A": 10,
         "B": 0,
         "C": 0
       },
@@ -3480,7 +3480,7 @@
       },
       "Numbani": {
         "A": 10,
-        "B": 20,
+        "B": 10,
         "C": 0
       },
       "Paraíso": {
@@ -3583,12 +3583,12 @@
         "Well": -10
       },
       "Lijiang Tower": {
-        "Night Market": 0,
-        "Garden": 0,
+        "Night Market": -10,
+        "Garden": -20,
         "Control Center": -10
       },
       "Nepal": {
-        "Village": -10,
+        "Village": -20,
         "Sanctum": -20,
         "Shrine": -20
       },
@@ -3687,7 +3687,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": 10,
+        "A": 0,
         "B": 10,
         "C": 10
       },
@@ -3717,7 +3717,7 @@
         "C": 0
       },
       "Eichenwalde": {
-        "A": 20,
+        "A": 10,
         "B": 20,
         "C": 20
       },
@@ -3948,7 +3948,7 @@
         "Well": 20
       },
       "Lijiang Tower": {
-        "Night Market": -10,
+        "Night Market": -20,
         "Garden": -20,
         "Control Center": -20
       },
@@ -4159,7 +4159,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": -10,
+        "A": 0,
         "B": 0,
         "C": 0
       },
@@ -4313,7 +4313,7 @@
         "Well": 10
       },
       "Lijiang Tower": {
-        "Night Market": 10,
+        "Night Market": 20,
         "Garden": 20,
         "Control Center": 20
       },
@@ -4324,7 +4324,7 @@
       },
       "Oasis": {
         "City Center": -10,
-        "Gardens": -10,
+        "Gardens": 0,
         "University": 0
       },
       "Antarctic Peninsula": {
@@ -4402,7 +4402,7 @@
         "B": 0
       },
       "Circuit Royal": {
-        "A": 0,
+        "A": 10,
         "B": 10,
         "C": 10
       },
@@ -4417,7 +4417,7 @@
         "C": 10
       },
       "Rialto": {
-        "A": 20,
+        "A": 10,
         "B": 20,
         "C": 20
       },
@@ -4437,7 +4437,7 @@
         "C": -10
       },
       "Havana": {
-        "A": 10,
+        "A": 20,
         "B": 10,
         "C": 10
       },
@@ -4524,7 +4524,7 @@
         "C": 10
       },
       "Rialto": {
-        "A": 20,
+        "A": 10,
         "B": 20,
         "C": 20
       },
@@ -4674,7 +4674,7 @@
     "Control": {
       "Ilios": {
         "Ruins": -10,
-        "Lighthouse": -10,
+        "Lighthouse": -20,
         "Well": -10
       },
       "Lijiang Tower": {
@@ -4704,7 +4704,7 @@
       },
       "Busan": {
         "Sanctuary": 0,
-        "Downtown": 10,
+        "Downtown": 0,
         "MEKA Base": 0
       }
     },
@@ -4804,7 +4804,7 @@
       "Havana": {
         "A": 20,
         "B": 20,
-        "C": 10
+        "C": 20
       },
       "Blizzard World": {
         "A": 20,
@@ -4824,7 +4824,7 @@
       "King's Row": {
         "A": 0,
         "B": 0,
-        "C": 0
+        "C": 10
       },
       "Midtown": {
         "A": 0,
@@ -5044,7 +5044,7 @@
       },
       "Lijiang Tower": {
         "Night Market": 0,
-        "Garden": -10,
+        "Garden": 0,
         "Control Center": 0
       },
       "Nepal": {
@@ -5182,7 +5182,7 @@
         "C": 20
       },
       "Hollywood": {
-        "A": 0,
+        "A": 10,
         "B": 0,
         "C": 0
       },
@@ -5254,7 +5254,7 @@
         "C": -10
       },
       "Rialto": {
-        "A": -20,
+        "A": -10,
         "B": -20,
         "C": -20
       },
@@ -5415,11 +5415,11 @@
       "Nepal": {
         "Village": 0,
         "Sanctum": -10,
-        "Shrine": 0
+        "Shrine": -10
       },
       "Oasis": {
-        "City Center": 20,
-        "Gardens": 20,
+        "City Center": 10,
+        "Gardens": 10,
         "University": 10
       },
       "Antarctic Peninsula": {
@@ -5554,7 +5554,7 @@
       "King's Row": {
         "A": 20,
         "B": 20,
-        "C": 20
+        "C": 10
       },
       "Midtown": {
         "A": 20,
@@ -6092,11 +6092,11 @@
         "Garden": 10
       },
       "Suravasa": {
-        "Market": 10,
+        "Market": 0,
         "Gardens": 0,
-        "Palace": 10,
-        "Temple": 20,
-        "Ruins": 20
+        "Palace": 0,
+        "Temple": 0,
+        "Ruins": 0
       }
     },
     "A-Team": {
@@ -6139,7 +6139,7 @@
       },
       "Lijiang Tower": {
         "Night Market": 0,
-        "Garden": 0,
+        "Garden": -10,
         "Control Center": 0
       },
       "Nepal": {
@@ -6242,7 +6242,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": -10,
+        "A": 0,
         "B": -10,
         "C": -10
       },
@@ -6349,7 +6349,7 @@
         "C": 0
       },
       "Rialto": {
-        "A": -10,
+        "A": 0,
         "B": -10,
         "C": -10
       },
@@ -6503,8 +6503,8 @@
         "Well": 10
       },
       "Lijiang Tower": {
-        "Night Market": 10,
-        "Garden": 10,
+        "Night Market": 0,
+        "Garden": 0,
         "Control Center": 10
       },
       "Nepal": {
@@ -6869,7 +6869,7 @@
       },
       "Lijiang Tower": {
         "Night Market": -10,
-        "Garden": 0,
+        "Garden": -10,
         "Control Center": 0
       },
       "Nepal": {
@@ -6880,7 +6880,7 @@
       "Oasis": {
         "City Center": -10,
         "Gardens": -20,
-        "University": -10
+        "University": -20
       },
       "Antarctic Peninsula": {
         "Drilling Rig": 10,
@@ -7244,7 +7244,7 @@
       },
       "Oasis": {
         "City Center": 10,
-        "Gardens": 20,
+        "Gardens": 10,
         "University": 10
       },
       "Antarctic Peninsula": {
@@ -7258,8 +7258,8 @@
         "Beach": -10
       },
       "Busan": {
-        "Sanctuary": 10,
-        "Downtown": 10,
+        "Sanctuary": 20,
+        "Downtown": 20,
         "MEKA Base": 10
       }
     },
@@ -7368,7 +7368,7 @@
       },
       "Eichenwalde": {
         "A": -10,
-        "B": 0,
+        "B": -10,
         "C": 0
       },
       "Hollywood": {
@@ -7697,12 +7697,12 @@
         "C": 10
       },
       "Junkertown": {
-        "A": -10,
+        "A": 0,
         "B": -10,
         "C": -10
       },
       "Rialto": {
-        "A": 0,
+        "A": -10,
         "B": 0,
         "C": 0
       },
@@ -7763,7 +7763,7 @@
       },
       "Neon Junction": {
         "A": 0,
-        "B": 0,
+        "B": -10,
         "C": 0
       },
       "Watchpoint: Grímsvötn": {
@@ -7809,7 +7809,7 @@
         "C": -10
       },
       "Rialto": {
-        "A": 0,
+        "A": -20,
         "B": 0,
         "C": 0
       },
@@ -8114,7 +8114,7 @@
       "Midtown": {
         "A": 0,
         "B": 0,
-        "C": -10
+        "C": 0
       },
       "Numbani": {
         "A": 20,
@@ -8200,7 +8200,7 @@
       },
       "Blizzard World": {
         "A": 0,
-        "B": 0,
+        "B": 10,
         "C": -10
       },
       "Eichenwalde": {
@@ -8215,7 +8215,7 @@
       },
       "King's Row": {
         "A": -10,
-        "B": -10,
+        "B": -20,
         "C": -10
       },
       "Midtown": {
@@ -8442,9 +8442,9 @@
         "C": -20
       },
       "Shambali Monastery": {
-        "A": -10,
+        "A": -20,
         "B": -10,
-        "C": -10
+        "C": -20
       },
       "Watchpoint: Gibraltar": {
         "A": -10,
@@ -8693,8 +8693,8 @@
         "Well": 20
       },
       "Lijiang Tower": {
-        "Night Market": -10,
-        "Garden": -10,
+        "Night Market": 0,
+        "Garden": 0,
         "Control Center": -10
       },
       "Nepal": {
@@ -8705,7 +8705,7 @@
       "Oasis": {
         "City Center": 0,
         "Gardens": 10,
-        "University": 20
+        "University": 10
       },
       "Antarctic Peninsula": {
         "Drilling Rig": 0,
@@ -8807,9 +8807,9 @@
         "C": 0
       },
       "Shambali Monastery": {
-        "A": -20,
+        "A": -10,
         "B": -20,
-        "C": -20
+        "C": -10
       },
       "Watchpoint: Gibraltar": {
         "A": 20,
@@ -8857,7 +8857,7 @@
         "C": 20
       },
       "Neon Junction": {
-        "A": 20,
+        "A": 10,
         "B": 20,
         "C": 0
       },
@@ -8939,7 +8939,7 @@
         "C": -10
       },
       "Hollywood": {
-        "A": 0,
+        "A": -10,
         "B": -10,
         "C": -10
       },
@@ -9013,7 +9013,7 @@
       },
       "Suravasa": {
         "Market": -10,
-        "Gardens": 0,
+        "Gardens": -10,
         "Palace": -10,
         "Temple": -10,
         "Ruins": -10
@@ -9162,7 +9162,7 @@
         "C": -20
       },
       "Rialto": {
-        "A": 10,
+        "A": 0,
         "B": 0,
         "C": 0
       },
@@ -9304,7 +9304,7 @@
         "C": -10
       },
       "Hollywood": {
-        "A": -20,
+        "A": -10,
         "B": -20,
         "C": -10
       },
@@ -9449,7 +9449,7 @@
       },
       "Busan": {
         "Sanctuary": -20,
-        "Downtown": 0,
+        "Downtown": -20,
         "MEKA Base": -20
       }
     },
@@ -9646,7 +9646,7 @@
       "Shambali Monastery": {
         "A": -10,
         "B": 0,
-        "C": -10
+        "C": 0
       },
       "Watchpoint: Gibraltar": {
         "A": 0,
@@ -9685,7 +9685,7 @@
       },
       "Numbani": {
         "A": 20,
-        "B": 0,
+        "B": 20,
         "C": 20
       },
       "Paraíso": {
@@ -9738,7 +9738,7 @@
         "Station": 10,
         "Bazaar": 20,
         "Resort": 10,
-        "Town Center": 0,
+        "Town Center": 10,
         "Garden": 10
       },
       "Suravasa": {
@@ -9746,7 +9746,7 @@
         "Gardens": 10,
         "Palace": 0,
         "Temple": 0,
-        "Ruins": 0
+        "Ruins": -10
       }
     },
     "A-Team": {
@@ -10303,8 +10303,8 @@
       },
       "Midtown": {
         "A": 0,
-        "B": 0,
-        "C": 0
+        "B": 10,
+        "C": 10
       },
       "Numbani": {
         "A": 20,
@@ -10394,7 +10394,7 @@
         "C": 10
       },
       "Eichenwalde": {
-        "A": -20,
+        "A": 0,
         "B": -20,
         "C": -10
       },
@@ -10410,7 +10410,7 @@
       },
       "Midtown": {
         "A": 10,
-        "B": 0,
+        "B": 10,
         "C": 0
       },
       "Numbani": {
@@ -10528,9 +10528,9 @@
         "Shrine": 10
       },
       "Oasis": {
-        "City Center": 20,
-        "Gardens": 10,
-        "University": 10
+        "City Center": 10,
+        "Gardens": 0,
+        "University": 0
       },
       "Antarctic Peninsula": {
         "Drilling Rig": -20,
@@ -10543,7 +10543,7 @@
         "Beach": -20
       },
       "Busan": {
-        "Sanctuary": 0,
+        "Sanctuary": -20,
         "Downtown": 0,
         "MEKA Base": 0
       }
@@ -10668,8 +10668,8 @@
       },
       "Midtown": {
         "A": 20,
-        "B": 20,
-        "C": 20
+        "B": 10,
+        "C": 10
       },
       "Numbani": {
         "A": -10,
@@ -10739,7 +10739,7 @@
         "C": -10
       },
       "Shambali Monastery": {
-        "A": 10,
+        "A": 0,
         "B": 10,
         "C": 0
       },
@@ -10775,7 +10775,7 @@
       },
       "Midtown": {
         "A": 10,
-        "B": 20,
+        "B": 10,
         "C": 20
       },
       "Numbani": {
@@ -10883,7 +10883,7 @@
         "Well": -10
       },
       "Lijiang Tower": {
-        "Night Market": 10,
+        "Night Market": 0,
         "Garden": 10,
         "Control Center": 10
       },
@@ -10898,7 +10898,7 @@
         "University": 20
       },
       "Antarctic Peninsula": {
-        "Drilling Rig": 10,
+        "Drilling Rig": 20,
         "Icebreaker": 10,
         "Anomaly": 10
       },
@@ -11094,7 +11094,7 @@
         "C": -20
       },
       "Rialto": {
-        "A": -10,
+        "A": -20,
         "B": -10,
         "C": -10
       },
@@ -11124,7 +11124,7 @@
         "C": 10
       },
       "Eichenwalde": {
-        "A": 0,
+        "A": -20,
         "B": 0,
         "C": -10
       },
@@ -11144,7 +11144,7 @@
         "C": 10
       },
       "Numbani": {
-        "A": 20,
+        "A": 0,
         "B": 20,
         "C": 20
       },
@@ -11556,7 +11556,7 @@
         "Arena": 0,
         "Ducts": 0,
         "Refinery": 0,
-        "Junkyard": 0,
+        "Junkyard": -10,
         "Bomb Flats": 0
       },
       "Aatlis": {
@@ -11639,7 +11639,7 @@
       },
       "Busan": {
         "Sanctuary": -10,
-        "Downtown": -10,
+        "Downtown": -20,
         "MEKA Base": -10
       }
     },
@@ -11935,7 +11935,7 @@
         "Market": 10,
         "Gardens": 0,
         "Palace": 10,
-        "Temple": 10,
+        "Temple": 20,
         "Ruins": 10
       }
     },
@@ -12201,7 +12201,7 @@
       "Shambali Monastery": {
         "A": 10,
         "B": 10,
-        "C": 10
+        "C": 0
       },
       "Watchpoint: Gibraltar": {
         "A": -10,
@@ -12293,7 +12293,7 @@
         "Station": 0,
         "Bazaar": 0,
         "Resort": 0,
-        "Town Center": 0,
+        "Town Center": -10,
         "Garden": 0
       },
       "Suravasa": {
@@ -12580,7 +12580,7 @@
       },
       "Blizzard World": {
         "A": 0,
-        "B": 10,
+        "B": 0,
         "C": 0
       },
       "Eichenwalde": {
@@ -12719,7 +12719,7 @@
       },
       "Oasis": {
         "City Center": 20,
-        "Gardens": 20,
+        "Gardens": 10,
         "University": 20
       },
       "Antarctic Peninsula": {
@@ -13016,7 +13016,7 @@
         "Arena": 0,
         "Ducts": 0,
         "Refinery": 0,
-        "Junkyard": -10,
+        "Junkyard": 0,
         "Bomb Flats": 0
       },
       "Aatlis": {
@@ -13073,9 +13073,9 @@
         "Well": -10
       },
       "Lijiang Tower": {
-        "Night Market": 20,
+        "Night Market": 10,
         "Garden": 10,
-        "Control Center": 10
+        "Control Center": 0
       },
       "Nepal": {
         "Village": 10,
@@ -13208,7 +13208,7 @@
       },
       "Eichenwalde": {
         "A": 0,
-        "B": 0,
+        "B": 10,
         "C": 0
       },
       "Hollywood": {
@@ -13289,7 +13289,7 @@
         "C": 20
       },
       "Route 66": {
-        "A": -10,
+        "A": 0,
         "B": 0,
         "C": 0
       },
@@ -13465,7 +13465,7 @@
       "Busan": {
         "Sanctuary": 0,
         "Downtown": 0,
-        "MEKA Base": 10
+        "MEKA Base": 0
       }
     },
     "Maps": {
@@ -13533,7 +13533,7 @@
       },
       "Dorado": {
         "A": 0,
-        "B": -10,
+        "B": 0,
         "C": 0
       },
       "Junkertown": {
@@ -14019,7 +14019,7 @@
         "C": 20
       },
       "Route 66": {
-        "A": 10,
+        "A": 0,
         "B": 10,
         "C": 10
       },
@@ -14126,7 +14126,7 @@
         "Gardens": 0,
         "Palace": -10,
         "Temple": -10,
-        "Ruins": -20
+        "Ruins": 0
       }
     },
     "A-Team": {
@@ -14195,7 +14195,7 @@
       "Busan": {
         "Sanctuary": -10,
         "Downtown": -10,
-        "MEKA Base": 0
+        "MEKA Base": -10
       }
     },
     "Maps": {
@@ -14282,7 +14282,7 @@
         "C": 10
       },
       "Shambali Monastery": {
-        "A": -20,
+        "A": -10,
         "B": -20,
         "C": -20
       },
@@ -14389,7 +14389,7 @@
         "C": 20
       },
       "Shambali Monastery": {
-        "A": -10,
+        "A": 0,
         "B": -20,
         "C": -20
       },
@@ -14399,7 +14399,7 @@
         "C": 0
       },
       "Havana": {
-        "A": 0,
+        "A": -10,
         "B": 0,
         "C": 0
       },
@@ -14487,11 +14487,11 @@
         "Garden": 0
       },
       "Suravasa": {
-        "Market": 20,
+        "Market": 10,
         "Gardens": 20,
-        "Palace": 20,
-        "Temple": 20,
-        "Ruins": 20
+        "Palace": 10,
+        "Temple": 10,
+        "Ruins": 10
       }
     },
     "A-Team": {
@@ -14558,7 +14558,7 @@
         "Beach": 0
       },
       "Busan": {
-        "Sanctuary": 20,
+        "Sanctuary": 10,
         "Downtown": 10,
         "MEKA Base": 10
       }
@@ -15012,7 +15012,7 @@
         "C": 0
       },
       "Shambali Monastery": {
-        "A": -10,
+        "A": -20,
         "B": 0,
         "C": 0
       },
@@ -15275,7 +15275,7 @@
       "Oasis": {
         "City Center": 20,
         "Gardens": 10,
-        "University": 20
+        "University": 10
       },
       "Antarctic Peninsula": {
         "Drilling Rig": 10,
@@ -15352,7 +15352,7 @@
         "B": 0
       },
       "Circuit Royal": {
-        "A": 0,
+        "A": -10,
         "B": 0,
         "C": 0
       },
@@ -15793,7 +15793,7 @@
       },
       "Neon Junction": {
         "A": 10,
-        "B": 0,
+        "B": 10,
         "C": 0
       },
       "Watchpoint: Grímsvötn": {
@@ -16003,9 +16003,9 @@
         "Shrine": 10
       },
       "Oasis": {
-        "City Center": 0,
-        "Gardens": 0,
-        "University": 0
+        "City Center": 10,
+        "Gardens": 20,
+        "University": 10
       },
       "Antarctic Peninsula": {
         "Drilling Rig": -10,
@@ -16132,7 +16132,7 @@
         "C": -20
       },
       "Hollywood": {
-        "A": 0,
+        "A": -20,
         "B": -20,
         "C": -20
       },
@@ -16677,9 +16677,9 @@
         "Garden": -10
       },
       "Suravasa": {
-        "Market": 10,
+        "Market": 20,
         "Gardens": 10,
-        "Palace": 10,
+        "Palace": 20,
         "Temple": 10,
         "Ruins": 20
       }
@@ -17217,8 +17217,8 @@
         "C": 20
       },
       "Blizzard World": {
-        "A": 0,
-        "B": 0,
+        "A": 10,
+        "B": 10,
         "C": 0
       },
       "Eichenwalde": {
@@ -17325,7 +17325,7 @@
       },
       "Blizzard World": {
         "A": 10,
-        "B": 0,
+        "B": 10,
         "C": 0
       },
       "Eichenwalde": {
@@ -17558,7 +17558,7 @@
       },
       "Rialto": {
         "A": 0,
-        "B": 10,
+        "B": 0,
         "C": 0
       },
       "Route 66": {
@@ -17844,7 +17844,7 @@
       },
       "Busan": {
         "Sanctuary": 10,
-        "Downtown": 0,
+        "Downtown": 10,
         "MEKA Base": 0
       }
     },
@@ -17952,7 +17952,7 @@
         "C": 10
       },
       "Eichenwalde": {
-        "A": 10,
+        "A": 20,
         "B": 10,
         "C": 0
       },
@@ -18140,7 +18140,7 @@
         "Market": 10,
         "Gardens": 20,
         "Palace": 20,
-        "Temple": 10,
+        "Temple": 20,
         "Ruins": 20
       }
     },
@@ -18183,8 +18183,8 @@
         "Well": -20
       },
       "Lijiang Tower": {
-        "Night Market": -10,
-        "Garden": -10,
+        "Night Market": 0,
+        "Garden": 0,
         "Control Center": 0
       },
       "Nepal": {
@@ -18328,7 +18328,7 @@
       },
       "King's Row": {
         "A": 0,
-        "B": 0,
+        "B": 10,
         "C": 0
       },
       "Midtown": {
@@ -18871,7 +18871,7 @@
         "Gardens": -10,
         "Palace": 0,
         "Temple": 0,
-        "Ruins": -20
+        "Ruins": -10
       }
     },
     "A-Team": {
@@ -18940,7 +18940,7 @@
       "Busan": {
         "Sanctuary": 20,
         "Downtown": 20,
-        "MEKA Base": 0
+        "MEKA Base": 20
       }
     },
     "Maps": {
@@ -19064,7 +19064,7 @@
       "Midtown": {
         "A": 20,
         "B": 20,
-        "C": 20
+        "C": 0
       },
       "Numbani": {
         "A": 0,
@@ -19115,7 +19115,7 @@
       },
       "Dorado": {
         "A": 0,
-        "B": 0,
+        "B": 10,
         "C": 10
       },
       "Junkertown": {
@@ -19288,12 +19288,12 @@
         "Shrine": 0
       },
       "Oasis": {
-        "City Center": -10,
-        "Gardens": -10,
-        "University": -10
+        "City Center": -20,
+        "Gardens": -20,
+        "University": -20
       },
       "Antarctic Peninsula": {
-        "Drilling Rig": 0,
+        "Drilling Rig": -10,
         "Icebreaker": -10,
         "Anomaly": 0
       },
@@ -19507,7 +19507,7 @@
         "C": 0
       },
       "Havana": {
-        "A": -10,
+        "A": 0,
         "B": -10,
         "C": -10
       },
@@ -19622,9 +19622,9 @@
         "Icebreaker": 10
       },
       "Busan": {
-        "Downtown": 10,
+        "Downtown": 20,
         "MEKA Base": 10,
-        "Sanctuary": 10
+        "Sanctuary": 20
       },
       "Ilios": {
         "Lighthouse": 0,
@@ -19644,7 +19644,7 @@
       "Oasis": {
         "City Center": 10,
         "Gardens": 20,
-        "University": 20
+        "University": 10
       },
       "Samoa": {
         "Beach": 10,
@@ -19787,7 +19787,7 @@
       },
       "Nepal": {
         "Village": -20,
-        "Sanctum": -20,
+        "Sanctum": -10,
         "Shrine": -20
       },
       "Oasis": {
@@ -19856,7 +19856,7 @@
         "C": 10
       },
       "Neon Junction": {
-        "A": 10,
+        "A": 20,
         "B": 10,
         "C": 0
       },
@@ -19911,7 +19911,7 @@
     "Defense": {
       "Blizzard World": {
         "A": 0,
-        "B": 10,
+        "B": 0,
         "C": 10
       },
       "Circuit Royal": {
